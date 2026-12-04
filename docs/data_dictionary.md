@@ -36,3 +36,6 @@ Each CSV is named for the table it answers (for example strain_by_state.csv, ky_
 
 ## docs/cleaning_log.csv
 Every cleaning step with rows before, rows after, values affected and the reason.
+
+## tableau_extracts/star/ (star schema, built by scripts/07_star_schema.py)
+See docs/star_schema.md for keys and grain. dim_hospital carries the hospital columns listed above (one row per hospital); dim_state adds the Kentucky vs border-states group; dim_date adds year, month, quarter and the covid_wave label (Winter 2020-21, Delta 2021, Omicron 2021-22, or Outside waves). fact_hospital_week carries the bed counts, occupancy and the cleaning flags, keyed by hospital_key and week_key.

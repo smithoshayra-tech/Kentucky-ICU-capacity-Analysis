@@ -46,6 +46,10 @@ More in `outputs/figures/` (Lexington-side vs Louisville-side, ICU size, staffin
 
 Six KPIs, each with a written definition in `docs/kpi_definitions.md`: ICU occupancy, strained hospitals (90%+), share of hospitals strained, ICU reporting completeness, critical staffing shortage rate, and the share of strained Kentucky hospital-weeks with no nearby room. The first five are calculated in SQL (`sql/04_kpi_state_week.sql`) and re-calculated in pandas; the script stops if they disagree. A recurring weekly report for the latest week is written to `outputs/weekly_kpi_report.md` (HHS reporting ended April 2024, so it shows the last available week).
 
+## Star schema
+
+The cleaned hospital-week file is also modeled as a star schema: one fact table (`fact_hospital_week`, one row per hospital per week) and three dimensions (`dim_hospital`, `dim_state`, `dim_date`). `scripts/07_star_schema.py` builds it in SQLite from `data_clean/`, runs 11 integrity checks (`sql/07_star_checks.sql`), and rebuilds two earlier results from the star to confirm it changes nothing: the Delta and Omicron wave comparison (`sql/06_star_wave_gap.sql`, Kentucky 62.2% vs 27.3% in Delta) and the weekly ICU occupancy KPI. Table definitions, keys and a diagram are in `docs/star_schema.md`. The dimension files are in `tableau_extracts/star/`; the large fact file is written there when you run the script and is not committed.
+
 ## How AI was used, and the controls around it
 
 This project was built with an AI coding assistant (Claude). The assistant drafted the code, thresholds and definitions, and the author reviewed them and is responsible for them. The data is public, aggregate hospital-level reporting with no patient records and no protected health information. Controls:
@@ -98,16 +102,16 @@ The built `dashboard/index.html` is already included. Rebuilding it needs Chart.
 ```
 data_raw/          you download these (ignored by git)
 data_clean/        cleaned hospital-week and state-week files
-docs/              cleaning_log.csv, data_dictionary.md, kpi_definitions.md
-scripts/           01 clean, 02 analyze, 03 figures, 04 dashboard, 05 SQL checks, 06 KPIs and weekly report
-sql/               four queries cross-checked against pandas
+docs/              cleaning_log.csv, data_dictionary.md, kpi_definitions.md, star_schema.md
+scripts/           01 clean, 02 analyze, 03 figures, 04 dashboard, 05 SQL checks, 06 KPIs and weekly report, 07 star schema
+sql/               four queries cross-checked against pandas, plus the star schema build, a wave query and its checks
 outputs/           result tables, headline_facts.json, figures/
-tableau_extracts/  flat files for Tableau or Power BI
+tableau_extracts/  flat files for Tableau or Power BI; star/ holds the star schema tables
 dashboard/         index.html
 ```
 
 ## Skills shown
 
-KPI definition and a recurring weekly report, SQL and pandas cross-validation, data cleaning with a documented decision log, outlier handling, confidence intervals and permutation tests, sensitivity analysis, time-series evaluation against a naive baseline, geographic analysis, dashboard design, and plain reporting of limits and a negative result.
+KPI definition and a recurring weekly report, dimensional modeling (star schema with integrity checks), SQL and pandas cross-validation, data cleaning with a documented decision log, outlier handling, confidence intervals and permutation tests, sensitivity analysis, time-series evaluation against a naive baseline, geographic analysis, dashboard design, and plain reporting of limits and a negative result.
 
 Data: HHS and CMS public data. Not affiliated with the University of Kentucky or any health system.

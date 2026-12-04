@@ -2,3 +2,4 @@ data_raw/
 dashboard/_chart.umd.js
 __pycache__/
 .DS_Store
+tableau_extracts/star/fact_hospital_week.csv
