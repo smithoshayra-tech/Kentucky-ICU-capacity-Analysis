@@ -1,0 +1,3188 @@
+week,wave,hospital_pk,side,no_room,only_across
+2020-08-02,,180004,West,False,False
+2020-08-02,,180012,West,False,False
+2020-08-02,,180018,East,False,False
+2020-08-02,,180020,East,False,False
+2020-08-02,,180029,East,False,False
+2020-08-02,,180043,East,False,False
+2020-08-02,,180064,East,False,False
+2020-08-02,,180080,East,False,False
+2020-08-02,,180116,West,False,False
+2020-08-09,,180004,West,False,False
+2020-08-09,,180029,East,False,False
+2020-08-09,,180043,East,False,False
+2020-08-09,,180103,East,False,False
+2020-08-09,,180116,West,False,False
+2020-08-09,,180132,East,False,False
+2020-08-09,,181323,West,False,False
+2020-08-09,,181329,East,False,False
+2020-08-09,,181331,East,True,False
+2020-08-16,,180043,East,False,False
+2020-08-16,,180080,East,False,False
+2020-08-16,,180116,West,False,False
+2020-08-16,,180127,East,False,False
+2020-08-16,,180132,East,False,False
+2020-08-16,,181323,West,False,False
+2020-08-16,,181329,East,False,False
+2020-08-16,,181331,East,False,False
+2020-08-23,,180004,West,False,False
+2020-08-23,,180029,East,False,False
+2020-08-23,,180043,East,False,False
+2020-08-23,,180116,West,False,False
+2020-08-23,,181329,East,False,False
+2020-08-23,,181331,East,False,False
+2020-08-30,,180004,West,False,False
+2020-08-30,,180029,East,False,False
+2020-08-30,,180043,East,False,False
+2020-08-30,,180064,East,False,False
+2020-08-30,,180080,East,False,False
+2020-08-30,,180103,East,False,False
+2020-08-30,,180116,West,False,False
+2020-08-30,,180127,East,False,False
+2020-08-30,,180130,West,False,False
+2020-08-30,,180132,East,False,False
+2020-08-30,,180143,East,False,False
+2020-08-30,,181323,West,False,False
+2020-08-30,,181329,East,False,False
+2020-09-06,,180004,West,False,False
+2020-09-06,,180009,East,True,False
+2020-09-06,,180020,East,False,False
+2020-09-06,,180043,East,False,False
+2020-09-06,,180049,East,False,False
+2020-09-06,,180080,East,False,False
+2020-09-06,,180116,West,False,False
+2020-09-06,,180132,East,False,False
+2020-09-13,,180004,West,False,False
+2020-09-13,,180020,East,False,False
+2020-09-13,,180029,East,False,False
+2020-09-13,,180043,East,False,False
+2020-09-13,,180064,East,False,False
+2020-09-13,,180069,East,False,False
+2020-09-13,,180080,East,False,False
+2020-09-13,,180116,West,False,False
+2020-09-13,,180132,East,False,False
+2020-09-20,,180004,West,False,False
+2020-09-20,,180018,East,False,False
+2020-09-20,,180029,East,False,False
+2020-09-20,,180116,West,False,False
+2020-09-20,,180132,East,False,False
+2020-09-20,,180143,East,False,False
+2020-09-20,,181329,East,False,False
+2020-09-20,,181331,East,False,False
+2020-09-27,,180004,West,False,False
+2020-09-27,,180012,West,False,False
+2020-09-27,,180018,East,False,False
+2020-09-27,,180043,East,False,False
+2020-09-27,,180080,East,False,False
+2020-09-27,,180116,West,False,False
+2020-09-27,,180132,East,False,False
+2020-09-27,,181323,West,False,False
+2020-09-27,,181331,East,False,False
+2020-10-04,,180004,West,False,False
+2020-10-04,,180005,East,False,False
+2020-10-04,,180029,East,False,False
+2020-10-04,,180043,East,False,False
+2020-10-04,,180080,East,False,False
+2020-10-04,,180116,West,False,False
+2020-10-04,,180132,East,False,False
+2020-10-04,,181323,West,False,False
+2020-10-11,,180004,West,False,False
+2020-10-11,,180005,East,False,False
+2020-10-11,,180012,West,False,False
+2020-10-11,,180020,East,False,False
+2020-10-11,,180029,East,False,False
+2020-10-11,,180043,East,False,False
+2020-10-11,,180045,East,False,False
+2020-10-11,,180080,East,False,False
+2020-10-11,,180116,West,False,False
+2020-10-11,,180130,West,False,False
+2020-10-11,,180132,East,False,False
+2020-10-11,,181323,West,False,False
+2020-10-11,,181331,East,False,False
+2020-10-18,Winter 2020-21,180004,West,False,False
+2020-10-18,Winter 2020-21,180005,East,False,False
+2020-10-18,Winter 2020-21,180012,West,False,False
+2020-10-18,Winter 2020-21,180018,East,False,False
+2020-10-18,Winter 2020-21,180029,East,False,False
+2020-10-18,Winter 2020-21,180043,East,False,False
+2020-10-18,Winter 2020-21,180044,East,True,False
+2020-10-18,Winter 2020-21,180080,East,False,False
+2020-10-18,Winter 2020-21,180103,East,False,False
+2020-10-18,Winter 2020-21,180116,West,False,False
+2020-10-18,Winter 2020-21,180130,West,False,False
+2020-10-18,Winter 2020-21,180132,East,False,False
+2020-10-18,Winter 2020-21,180141,West,False,False
+2020-10-18,Winter 2020-21,181331,East,True,False
+2020-10-25,Winter 2020-21,180004,West,False,False
+2020-10-25,Winter 2020-21,180005,East,False,False
+2020-10-25,Winter 2020-21,180009,East,False,False
+2020-10-25,Winter 2020-21,180013,West,False,False
+2020-10-25,Winter 2020-21,180043,East,False,False
+2020-10-25,Winter 2020-21,180044,East,False,False
+2020-10-25,Winter 2020-21,180080,East,False,False
+2020-10-25,Winter 2020-21,180116,West,False,False
+2020-10-25,Winter 2020-21,180130,West,False,False
+2020-10-25,Winter 2020-21,180132,East,False,False
+2020-10-25,Winter 2020-21,180141,West,False,False
+2020-11-01,Winter 2020-21,180004,West,False,False
+2020-11-01,Winter 2020-21,180005,East,False,False
+2020-11-01,Winter 2020-21,180013,West,False,False
+2020-11-01,Winter 2020-21,180029,East,False,False
+2020-11-01,Winter 2020-21,180043,East,False,False
+2020-11-01,Winter 2020-21,180045,East,False,False
+2020-11-01,Winter 2020-21,180080,East,False,False
+2020-11-01,Winter 2020-21,180102,West,False,False
+2020-11-01,Winter 2020-21,180116,West,False,False
+2020-11-01,Winter 2020-21,180132,East,False,False
+2020-11-01,Winter 2020-21,180141,West,False,False
+2020-11-01,Winter 2020-21,181328,East,False,False
+2020-11-08,Winter 2020-21,180004,West,False,False
+2020-11-08,Winter 2020-21,180005,East,False,False
+2020-11-08,Winter 2020-21,180012,West,False,False
+2020-11-08,Winter 2020-21,180013,West,False,False
+2020-11-08,Winter 2020-21,180029,East,False,False
+2020-11-08,Winter 2020-21,180035,East,False,False
+2020-11-08,Winter 2020-21,180043,East,False,False
+2020-11-08,Winter 2020-21,180045,East,False,False
+2020-11-08,Winter 2020-21,180064,East,False,False
+2020-11-08,Winter 2020-21,180080,East,False,False
+2020-11-08,Winter 2020-21,180116,West,False,False
+2020-11-08,Winter 2020-21,180130,West,False,False
+2020-11-08,Winter 2020-21,180132,East,False,False
+2020-11-08,Winter 2020-21,180141,West,False,False
+2020-11-08,Winter 2020-21,181331,East,False,False
+2020-11-15,Winter 2020-21,180004,West,False,False
+2020-11-15,Winter 2020-21,180005,East,False,False
+2020-11-15,Winter 2020-21,180012,West,False,False
+2020-11-15,Winter 2020-21,180013,West,False,False
+2020-11-15,Winter 2020-21,180025,West,False,False
+2020-11-15,Winter 2020-21,180029,East,False,False
+2020-11-15,Winter 2020-21,180043,East,False,False
+2020-11-15,Winter 2020-21,180049,East,False,False
+2020-11-15,Winter 2020-21,180080,East,False,False
+2020-11-15,Winter 2020-21,180116,West,False,False
+2020-11-15,Winter 2020-21,180132,East,False,False
+2020-11-15,Winter 2020-21,180141,West,False,False
+2020-11-15,Winter 2020-21,181331,East,False,False
+2020-11-22,Winter 2020-21,180004,West,False,False
+2020-11-22,Winter 2020-21,180005,East,False,False
+2020-11-22,Winter 2020-21,180012,West,False,False
+2020-11-22,Winter 2020-21,180013,West,False,False
+2020-11-22,Winter 2020-21,180029,East,False,False
+2020-11-22,Winter 2020-21,180043,East,False,False
+2020-11-22,Winter 2020-21,180080,East,False,False
+2020-11-22,Winter 2020-21,180087,East,False,False
+2020-11-22,Winter 2020-21,180102,West,False,False
+2020-11-22,Winter 2020-21,180116,West,False,False
+2020-11-22,Winter 2020-21,180127,East,False,False
+2020-11-22,Winter 2020-21,180130,West,False,False
+2020-11-22,Winter 2020-21,180132,East,False,False
+2020-11-22,Winter 2020-21,180141,West,False,False
+2020-11-22,Winter 2020-21,181331,East,False,False
+2020-11-29,Winter 2020-21,180004,West,False,False
+2020-11-29,Winter 2020-21,180005,East,False,False
+2020-11-29,Winter 2020-21,180013,West,False,False
+2020-11-29,Winter 2020-21,180018,East,False,False
+2020-11-29,Winter 2020-21,180029,East,False,False
+2020-11-29,Winter 2020-21,180043,East,False,False
+2020-11-29,Winter 2020-21,180044,East,False,False
+2020-11-29,Winter 2020-21,180049,East,False,False
+2020-11-29,Winter 2020-21,180080,East,False,False
+2020-11-29,Winter 2020-21,180103,East,False,False
+2020-11-29,Winter 2020-21,180116,West,False,False
+2020-11-29,Winter 2020-21,180127,East,False,False
+2020-11-29,Winter 2020-21,180130,West,False,False
+2020-11-29,Winter 2020-21,180132,East,False,False
+2020-11-29,Winter 2020-21,180141,West,False,False
+2020-11-29,Winter 2020-21,181323,West,False,False
+2020-12-06,Winter 2020-21,180004,West,False,False
+2020-12-06,Winter 2020-21,180005,East,False,False
+2020-12-06,Winter 2020-21,180013,West,False,False
+2020-12-06,Winter 2020-21,180018,East,False,False
+2020-12-06,Winter 2020-21,180029,East,False,False
+2020-12-06,Winter 2020-21,180043,East,False,False
+2020-12-06,Winter 2020-21,180067,East,False,False
+2020-12-06,Winter 2020-21,180069,East,False,False
+2020-12-06,Winter 2020-21,180080,East,False,False
+2020-12-06,Winter 2020-21,180087,East,False,False
+2020-12-06,Winter 2020-21,180103,East,False,False
+2020-12-06,Winter 2020-21,180116,West,False,False
+2020-12-06,Winter 2020-21,180128,East,False,False
+2020-12-06,Winter 2020-21,180132,East,False,False
+2020-12-06,Winter 2020-21,180141,West,False,False
+2020-12-06,Winter 2020-21,181323,West,False,False
+2020-12-06,Winter 2020-21,181328,East,False,False
+2020-12-06,Winter 2020-21,181331,East,False,False
+2020-12-13,Winter 2020-21,180004,West,False,False
+2020-12-13,Winter 2020-21,180005,East,False,False
+2020-12-13,Winter 2020-21,180013,West,False,False
+2020-12-13,Winter 2020-21,180029,East,False,False
+2020-12-13,Winter 2020-21,180043,East,False,False
+2020-12-13,Winter 2020-21,180049,East,False,False
+2020-12-13,Winter 2020-21,180064,East,False,False
+2020-12-13,Winter 2020-21,180067,East,False,False
+2020-12-13,Winter 2020-21,180080,East,False,False
+2020-12-13,Winter 2020-21,180103,East,False,False
+2020-12-13,Winter 2020-21,180116,West,False,False
+2020-12-13,Winter 2020-21,180127,East,False,False
+2020-12-13,Winter 2020-21,180128,East,False,False
+2020-12-13,Winter 2020-21,180132,East,False,False
+2020-12-13,Winter 2020-21,180141,West,False,False
+2020-12-13,Winter 2020-21,181323,West,False,False
+2020-12-20,Winter 2020-21,180004,West,False,False
+2020-12-20,Winter 2020-21,180005,East,False,False
+2020-12-20,Winter 2020-21,180012,West,False,False
+2020-12-20,Winter 2020-21,180013,West,False,False
+2020-12-20,Winter 2020-21,180029,East,False,False
+2020-12-20,Winter 2020-21,180043,East,False,False
+2020-12-20,Winter 2020-21,180080,East,False,False
+2020-12-20,Winter 2020-21,180116,West,False,False
+2020-12-20,Winter 2020-21,180127,East,False,False
+2020-12-20,Winter 2020-21,180132,East,False,False
+2020-12-20,Winter 2020-21,181323,West,False,False
+2020-12-20,Winter 2020-21,181331,East,False,False
+2020-12-27,Winter 2020-21,180004,West,False,False
+2020-12-27,Winter 2020-21,180005,East,False,False
+2020-12-27,Winter 2020-21,180013,West,False,False
+2020-12-27,Winter 2020-21,180018,East,False,False
+2020-12-27,Winter 2020-21,180029,East,False,False
+2020-12-27,Winter 2020-21,180043,East,False,False
+2020-12-27,Winter 2020-21,180064,East,False,False
+2020-12-27,Winter 2020-21,180067,East,False,False
+2020-12-27,Winter 2020-21,180080,East,False,False
+2020-12-27,Winter 2020-21,180087,East,False,False
+2020-12-27,Winter 2020-21,180116,West,False,False
+2020-12-27,Winter 2020-21,180127,East,False,False
+2020-12-27,Winter 2020-21,180132,East,False,False
+2020-12-27,Winter 2020-21,181323,West,False,False
+2020-12-27,Winter 2020-21,181331,East,False,False
+2021-01-03,Winter 2020-21,180004,West,False,False
+2021-01-03,Winter 2020-21,180005,East,False,False
+2021-01-03,Winter 2020-21,180010,East,False,False
+2021-01-03,Winter 2020-21,180013,West,False,False
+2021-01-03,Winter 2020-21,180029,East,False,False
+2021-01-03,Winter 2020-21,180043,East,False,False
+2021-01-03,Winter 2020-21,180044,East,True,False
+2021-01-03,Winter 2020-21,180067,East,False,False
+2021-01-03,Winter 2020-21,180080,East,False,False
+2021-01-03,Winter 2020-21,180087,East,False,False
+2021-01-03,Winter 2020-21,180116,West,False,False
+2021-01-03,Winter 2020-21,180127,East,False,False
+2021-01-03,Winter 2020-21,180128,East,False,False
+2021-01-03,Winter 2020-21,180132,East,False,False
+2021-01-03,Winter 2020-21,180141,West,False,False
+2021-01-03,Winter 2020-21,181323,West,False,False
+2021-01-10,Winter 2020-21,180004,West,False,False
+2021-01-10,Winter 2020-21,180005,East,False,False
+2021-01-10,Winter 2020-21,180013,West,False,False
+2021-01-10,Winter 2020-21,180018,East,False,False
+2021-01-10,Winter 2020-21,180029,East,False,False
+2021-01-10,Winter 2020-21,180043,East,False,False
+2021-01-10,Winter 2020-21,180064,East,False,False
+2021-01-10,Winter 2020-21,180067,East,False,False
+2021-01-10,Winter 2020-21,180080,East,False,False
+2021-01-10,Winter 2020-21,180116,West,False,False
+2021-01-10,Winter 2020-21,180127,East,False,False
+2021-01-10,Winter 2020-21,180128,East,False,False
+2021-01-10,Winter 2020-21,180132,East,False,False
+2021-01-10,Winter 2020-21,180141,West,False,False
+2021-01-10,Winter 2020-21,181323,West,False,False
+2021-01-10,Winter 2020-21,181331,East,False,False
+2021-01-17,Winter 2020-21,180004,West,False,False
+2021-01-17,Winter 2020-21,180005,East,False,False
+2021-01-17,Winter 2020-21,180013,West,False,False
+2021-01-17,Winter 2020-21,180018,East,False,False
+2021-01-17,Winter 2020-21,180029,East,False,False
+2021-01-17,Winter 2020-21,180043,East,False,False
+2021-01-17,Winter 2020-21,180044,East,False,False
+2021-01-17,Winter 2020-21,180080,East,False,False
+2021-01-17,Winter 2020-21,180103,East,False,False
+2021-01-17,Winter 2020-21,180116,West,False,False
+2021-01-17,Winter 2020-21,180127,East,False,False
+2021-01-17,Winter 2020-21,180132,East,False,False
+2021-01-17,Winter 2020-21,180139,East,False,False
+2021-01-17,Winter 2020-21,180141,West,False,False
+2021-01-17,Winter 2020-21,181323,West,False,False
+2021-01-17,Winter 2020-21,181331,East,False,False
+2021-01-24,Winter 2020-21,180004,West,False,False
+2021-01-24,Winter 2020-21,180005,East,False,False
+2021-01-24,Winter 2020-21,180012,West,False,False
+2021-01-24,Winter 2020-21,180013,West,False,False
+2021-01-24,Winter 2020-21,180043,East,False,False
+2021-01-24,Winter 2020-21,180067,East,False,False
+2021-01-24,Winter 2020-21,180069,East,False,False
+2021-01-24,Winter 2020-21,180080,East,False,False
+2021-01-24,Winter 2020-21,180103,East,False,False
+2021-01-24,Winter 2020-21,180116,West,False,False
+2021-01-24,Winter 2020-21,180127,East,False,False
+2021-01-24,Winter 2020-21,180132,East,False,False
+2021-01-24,Winter 2020-21,180141,West,False,False
+2021-01-24,Winter 2020-21,181323,West,False,False
+2021-01-31,Winter 2020-21,180004,West,False,False
+2021-01-31,Winter 2020-21,180005,East,False,False
+2021-01-31,Winter 2020-21,180012,West,False,False
+2021-01-31,Winter 2020-21,180013,West,False,False
+2021-01-31,Winter 2020-21,180025,West,False,False
+2021-01-31,Winter 2020-21,180029,East,False,False
+2021-01-31,Winter 2020-21,180043,East,False,False
+2021-01-31,Winter 2020-21,180067,East,False,False
+2021-01-31,Winter 2020-21,180080,East,False,False
+2021-01-31,Winter 2020-21,180103,East,False,False
+2021-01-31,Winter 2020-21,180116,West,False,False
+2021-01-31,Winter 2020-21,180127,East,False,False
+2021-01-31,Winter 2020-21,180132,East,False,False
+2021-01-31,Winter 2020-21,180139,East,False,False
+2021-01-31,Winter 2020-21,180141,West,False,False
+2021-01-31,Winter 2020-21,181323,West,False,False
+2021-02-07,Winter 2020-21,180004,West,False,False
+2021-02-07,Winter 2020-21,180005,East,False,False
+2021-02-07,Winter 2020-21,180012,West,False,False
+2021-02-07,Winter 2020-21,180013,West,False,False
+2021-02-07,Winter 2020-21,180018,East,False,False
+2021-02-07,Winter 2020-21,180043,East,False,False
+2021-02-07,Winter 2020-21,180064,East,False,False
+2021-02-07,Winter 2020-21,180069,East,False,False
+2021-02-07,Winter 2020-21,180080,East,False,False
+2021-02-07,Winter 2020-21,180116,West,False,False
+2021-02-07,Winter 2020-21,180127,East,False,False
+2021-02-07,Winter 2020-21,180132,East,False,False
+2021-02-07,Winter 2020-21,180141,West,False,False
+2021-02-07,Winter 2020-21,181323,West,False,False
+2021-02-14,Winter 2020-21,180005,East,False,False
+2021-02-14,Winter 2020-21,180012,West,False,False
+2021-02-14,Winter 2020-21,180013,West,False,False
+2021-02-14,Winter 2020-21,180018,East,False,False
+2021-02-14,Winter 2020-21,180043,East,False,False
+2021-02-14,Winter 2020-21,180064,East,False,False
+2021-02-14,Winter 2020-21,180080,East,False,False
+2021-02-14,Winter 2020-21,180116,West,False,False
+2021-02-14,Winter 2020-21,180127,East,False,False
+2021-02-14,Winter 2020-21,180132,East,False,False
+2021-02-14,Winter 2020-21,180139,East,False,False
+2021-02-14,Winter 2020-21,180141,West,False,False
+2021-02-14,Winter 2020-21,181323,West,False,False
+2021-02-14,Winter 2020-21,181331,East,False,False
+2021-02-21,Winter 2020-21,180004,West,False,False
+2021-02-21,Winter 2020-21,180005,East,False,False
+2021-02-21,Winter 2020-21,180013,West,False,False
+2021-02-21,Winter 2020-21,180018,East,False,False
+2021-02-21,Winter 2020-21,180029,East,False,False
+2021-02-21,Winter 2020-21,180038,West,False,False
+2021-02-21,Winter 2020-21,180043,East,False,False
+2021-02-21,Winter 2020-21,180067,East,False,False
+2021-02-21,Winter 2020-21,180080,East,False,False
+2021-02-21,Winter 2020-21,180116,West,False,False
+2021-02-21,Winter 2020-21,180127,East,False,False
+2021-02-21,Winter 2020-21,180132,East,False,False
+2021-02-21,Winter 2020-21,180141,West,False,False
+2021-02-21,Winter 2020-21,181323,West,False,False
+2021-02-21,Winter 2020-21,181331,East,False,False
+2021-02-28,Winter 2020-21,180004,West,False,False
+2021-02-28,Winter 2020-21,180005,East,False,False
+2021-02-28,Winter 2020-21,180013,West,False,False
+2021-02-28,Winter 2020-21,180029,East,False,False
+2021-02-28,Winter 2020-21,180043,East,False,False
+2021-02-28,Winter 2020-21,180069,East,False,False
+2021-02-28,Winter 2020-21,180080,East,False,False
+2021-02-28,Winter 2020-21,180116,West,False,False
+2021-02-28,Winter 2020-21,180132,East,False,False
+2021-02-28,Winter 2020-21,180141,West,False,False
+2021-02-28,Winter 2020-21,181331,East,False,False
+2021-03-07,,180004,West,False,False
+2021-03-07,,180005,East,False,False
+2021-03-07,,180029,East,False,False
+2021-03-07,,180043,East,False,False
+2021-03-07,,180064,East,False,False
+2021-03-07,,180067,East,False,False
+2021-03-07,,180080,East,False,False
+2021-03-07,,180116,West,False,False
+2021-03-07,,180132,East,False,False
+2021-03-07,,180141,West,False,False
+2021-03-07,,181323,West,False,False
+2021-03-07,,181331,East,False,False
+2021-03-14,,180004,West,False,False
+2021-03-14,,180005,East,False,False
+2021-03-14,,180020,East,False,False
+2021-03-14,,180029,East,False,False
+2021-03-14,,180043,East,False,False
+2021-03-14,,180067,East,False,False
+2021-03-14,,180080,East,False,False
+2021-03-14,,180116,West,False,False
+2021-03-14,,180132,East,False,False
+2021-03-14,,180154,East,False,False
+2021-03-14,,181331,East,False,False
+2021-03-21,,180004,West,False,False
+2021-03-21,,180018,East,False,False
+2021-03-21,,180043,East,False,False
+2021-03-21,,180080,East,False,False
+2021-03-21,,180116,West,False,False
+2021-03-21,,180132,East,False,False
+2021-03-21,,181323,West,False,False
+2021-03-21,,181331,East,False,False
+2021-03-28,,180004,West,False,False
+2021-03-28,,180005,East,False,False
+2021-03-28,,180018,East,False,False
+2021-03-28,,180043,East,False,False
+2021-03-28,,180080,East,False,False
+2021-03-28,,180116,West,False,False
+2021-03-28,,180132,East,False,False
+2021-03-28,,180154,East,False,False
+2021-03-28,,181323,West,False,False
+2021-03-28,,181331,East,False,False
+2021-04-04,,180004,West,False,False
+2021-04-04,,180005,East,False,False
+2021-04-04,,180043,East,False,False
+2021-04-04,,180064,East,False,False
+2021-04-04,,180067,East,False,False
+2021-04-04,,180080,East,False,False
+2021-04-04,,180116,West,False,False
+2021-04-04,,180132,East,False,False
+2021-04-04,,181323,West,False,False
+2021-04-04,,181331,East,False,False
+2021-04-11,,180004,West,False,False
+2021-04-11,,180005,East,False,False
+2021-04-11,,180013,West,False,False
+2021-04-11,,180043,East,False,False
+2021-04-11,,180067,East,False,False
+2021-04-11,,180116,West,False,False
+2021-04-11,,180127,East,False,False
+2021-04-11,,181331,East,False,False
+2021-04-18,,180004,West,False,False
+2021-04-18,,180005,East,False,False
+2021-04-18,,180018,East,False,False
+2021-04-18,,180043,East,False,False
+2021-04-18,,180080,East,False,False
+2021-04-18,,180116,West,False,False
+2021-04-18,,180132,East,False,False
+2021-04-18,,180141,West,False,False
+2021-04-18,,181323,West,False,False
+2021-04-25,,180004,West,False,False
+2021-04-25,,180005,East,False,False
+2021-04-25,,180010,East,False,False
+2021-04-25,,180043,East,False,False
+2021-04-25,,180080,East,False,False
+2021-04-25,,180116,West,False,False
+2021-04-25,,180132,East,False,False
+2021-04-25,,180141,West,False,False
+2021-04-25,,181323,West,False,False
+2021-04-25,,181331,East,False,False
+2021-05-02,,180004,West,False,False
+2021-05-02,,180005,East,False,False
+2021-05-02,,180013,West,False,False
+2021-05-02,,180043,East,False,False
+2021-05-02,,180080,East,False,False
+2021-05-02,,180116,West,False,False
+2021-05-02,,180132,East,False,False
+2021-05-02,,180139,East,False,False
+2021-05-02,,180141,West,False,False
+2021-05-02,,181331,East,False,False
+2021-05-09,,180004,West,False,False
+2021-05-09,,180005,East,False,False
+2021-05-09,,180012,West,False,False
+2021-05-09,,180013,West,False,False
+2021-05-09,,180018,East,False,False
+2021-05-09,,180029,East,False,False
+2021-05-09,,180043,East,False,False
+2021-05-09,,180067,East,False,False
+2021-05-09,,180080,East,False,False
+2021-05-09,,180116,West,False,False
+2021-05-09,,180132,East,False,False
+2021-05-09,,180139,East,False,False
+2021-05-09,,180141,West,False,False
+2021-05-09,,181323,West,False,False
+2021-05-09,,181331,East,False,False
+2021-05-16,,180004,West,False,False
+2021-05-16,,180005,East,False,False
+2021-05-16,,180010,East,False,False
+2021-05-16,,180018,East,False,False
+2021-05-16,,180029,East,False,False
+2021-05-16,,180043,East,False,False
+2021-05-16,,180067,East,False,False
+2021-05-16,,180116,West,False,False
+2021-05-16,,180132,East,False,False
+2021-05-16,,180141,West,False,False
+2021-05-16,,181331,East,False,False
+2021-05-23,,180004,West,False,False
+2021-05-23,,180005,East,False,False
+2021-05-23,,180018,East,False,False
+2021-05-23,,180029,East,False,False
+2021-05-23,,180043,East,False,False
+2021-05-23,,180067,East,False,False
+2021-05-23,,180070,West,False,False
+2021-05-23,,180080,East,False,False
+2021-05-23,,180116,West,False,False
+2021-05-23,,180139,East,False,False
+2021-05-23,,180141,West,False,False
+2021-05-23,,181323,West,False,False
+2021-05-23,,181331,East,False,False
+2021-05-30,,180004,West,False,False
+2021-05-30,,180005,East,False,False
+2021-05-30,,180018,East,False,False
+2021-05-30,,180029,East,False,False
+2021-05-30,,180043,East,False,False
+2021-05-30,,180067,East,False,False
+2021-05-30,,180116,West,False,False
+2021-05-30,,180127,East,False,False
+2021-05-30,,180141,West,False,False
+2021-05-30,,181323,West,False,False
+2021-06-06,,180004,West,False,False
+2021-06-06,,180005,East,False,False
+2021-06-06,,180010,East,False,False
+2021-06-06,,180029,East,False,False
+2021-06-06,,180043,East,False,False
+2021-06-06,,180067,East,False,False
+2021-06-06,,180070,West,False,False
+2021-06-06,,180116,West,False,False
+2021-06-06,,180127,East,False,False
+2021-06-06,,180141,West,False,False
+2021-06-06,,181331,East,False,False
+2021-06-13,,180004,West,False,False
+2021-06-13,,180005,East,False,False
+2021-06-13,,180010,East,False,False
+2021-06-13,,180018,East,False,False
+2021-06-13,,180029,East,False,False
+2021-06-13,,180043,East,False,False
+2021-06-13,,180067,East,False,False
+2021-06-13,,180080,East,False,False
+2021-06-13,,180115,East,False,False
+2021-06-13,,180116,West,False,False
+2021-06-13,,180127,East,False,False
+2021-06-13,,180132,East,False,False
+2021-06-13,,180139,East,False,False
+2021-06-13,,180141,West,False,False
+2021-06-13,,181323,West,False,False
+2021-06-20,,180004,West,False,False
+2021-06-20,,180005,East,False,False
+2021-06-20,,180018,East,False,False
+2021-06-20,,180029,East,False,False
+2021-06-20,,180043,East,False,False
+2021-06-20,,180067,East,False,False
+2021-06-20,,180080,East,False,False
+2021-06-20,,180116,West,False,False
+2021-06-20,,180132,East,False,False
+2021-06-20,,180141,West,False,False
+2021-06-20,,181323,West,False,False
+2021-06-27,,180004,West,False,False
+2021-06-27,,180005,East,False,False
+2021-06-27,,180010,East,False,False
+2021-06-27,,180029,East,False,False
+2021-06-27,,180043,East,False,False
+2021-06-27,,180067,East,False,False
+2021-06-27,,180080,East,False,False
+2021-06-27,,180116,West,False,False
+2021-06-27,,180132,East,False,False
+2021-06-27,,180139,East,False,False
+2021-06-27,,180141,West,False,False
+2021-06-27,,181323,West,False,False
+2021-07-04,,180004,West,False,False
+2021-07-04,,180005,East,False,False
+2021-07-04,,180012,West,False,False
+2021-07-04,,180018,East,False,False
+2021-07-04,,180029,East,False,False
+2021-07-04,,180043,East,False,False
+2021-07-04,,180067,East,False,False
+2021-07-04,,180080,East,False,False
+2021-07-04,,180116,West,False,False
+2021-07-04,,180127,East,False,False
+2021-07-04,,180132,East,False,False
+2021-07-04,,180141,West,False,False
+2021-07-11,,180004,West,False,False
+2021-07-11,,180005,East,False,False
+2021-07-11,,180013,West,False,False
+2021-07-11,,180029,East,False,False
+2021-07-11,,180043,East,False,False
+2021-07-11,,180067,East,False,False
+2021-07-11,,180080,East,False,False
+2021-07-11,,180116,West,False,False
+2021-07-11,,180132,East,False,False
+2021-07-11,,180141,West,False,False
+2021-07-18,,180004,West,False,False
+2021-07-18,,180005,East,False,False
+2021-07-18,,180010,East,False,False
+2021-07-18,,180013,West,False,False
+2021-07-18,,180029,East,False,False
+2021-07-18,,180043,East,False,False
+2021-07-18,,180067,East,False,False
+2021-07-18,,180070,West,False,False
+2021-07-18,,180080,East,False,False
+2021-07-18,,180116,West,False,False
+2021-07-18,,180132,East,False,False
+2021-07-18,,180139,East,False,False
+2021-07-18,,180141,West,False,False
+2021-07-25,Delta 2021,180004,West,False,False
+2021-07-25,Delta 2021,180005,East,False,False
+2021-07-25,Delta 2021,180013,West,False,False
+2021-07-25,Delta 2021,180029,East,False,False
+2021-07-25,Delta 2021,180043,East,False,False
+2021-07-25,Delta 2021,180064,East,False,False
+2021-07-25,Delta 2021,180067,East,False,False
+2021-07-25,Delta 2021,180080,East,False,False
+2021-07-25,Delta 2021,180102,West,False,False
+2021-07-25,Delta 2021,180103,East,False,False
+2021-07-25,Delta 2021,180116,West,False,False
+2021-07-25,Delta 2021,180127,East,False,False
+2021-07-25,Delta 2021,180132,East,False,False
+2021-07-25,Delta 2021,180141,West,False,False
+2021-07-25,Delta 2021,181331,East,False,False
+2021-08-01,Delta 2021,180005,East,False,False
+2021-08-01,Delta 2021,180010,East,False,False
+2021-08-01,Delta 2021,180012,West,False,False
+2021-08-01,Delta 2021,180013,West,False,False
+2021-08-01,Delta 2021,180018,East,False,False
+2021-08-01,Delta 2021,180029,East,False,False
+2021-08-01,Delta 2021,180043,East,False,False
+2021-08-01,Delta 2021,180067,East,False,False
+2021-08-01,Delta 2021,180069,East,False,False
+2021-08-01,Delta 2021,180070,West,False,False
+2021-08-01,Delta 2021,180078,East,False,False
+2021-08-01,Delta 2021,180080,East,False,False
+2021-08-01,Delta 2021,180116,West,False,False
+2021-08-01,Delta 2021,180127,East,False,False
+2021-08-01,Delta 2021,180132,East,False,False
+2021-08-01,Delta 2021,180139,East,False,False
+2021-08-01,Delta 2021,180141,West,False,False
+2021-08-01,Delta 2021,181329,East,False,False
+2021-08-01,Delta 2021,181331,East,False,False
+2021-08-08,Delta 2021,180004,West,False,False
+2021-08-08,Delta 2021,180005,East,False,False
+2021-08-08,Delta 2021,180010,East,False,False
+2021-08-08,Delta 2021,180012,West,False,False
+2021-08-08,Delta 2021,180013,West,False,False
+2021-08-08,Delta 2021,180018,East,False,False
+2021-08-08,Delta 2021,180029,East,False,False
+2021-08-08,Delta 2021,180043,East,False,False
+2021-08-08,Delta 2021,180067,East,False,False
+2021-08-08,Delta 2021,180070,West,False,False
+2021-08-08,Delta 2021,180080,East,False,False
+2021-08-08,Delta 2021,180103,East,False,False
+2021-08-08,Delta 2021,180116,West,False,False
+2021-08-08,Delta 2021,180127,East,False,False
+2021-08-08,Delta 2021,180128,East,False,False
+2021-08-08,Delta 2021,180132,East,False,False
+2021-08-08,Delta 2021,180141,West,False,False
+2021-08-08,Delta 2021,181331,East,False,False
+2021-08-15,Delta 2021,180004,West,False,False
+2021-08-15,Delta 2021,180005,East,False,False
+2021-08-15,Delta 2021,180013,West,False,False
+2021-08-15,Delta 2021,180016,West,False,False
+2021-08-15,Delta 2021,180020,East,False,False
+2021-08-15,Delta 2021,180029,East,False,False
+2021-08-15,Delta 2021,180043,East,False,False
+2021-08-15,Delta 2021,180056,West,False,False
+2021-08-15,Delta 2021,180067,East,False,False
+2021-08-15,Delta 2021,180070,West,False,False
+2021-08-15,Delta 2021,180078,East,False,False
+2021-08-15,Delta 2021,180080,East,False,False
+2021-08-15,Delta 2021,180116,West,True,False
+2021-08-15,Delta 2021,180127,East,False,False
+2021-08-15,Delta 2021,180128,East,False,False
+2021-08-15,Delta 2021,180132,East,False,False
+2021-08-15,Delta 2021,180139,East,False,False
+2021-08-15,Delta 2021,180141,West,False,False
+2021-08-15,Delta 2021,181331,East,True,False
+2021-08-22,Delta 2021,180001,East,True,False
+2021-08-22,Delta 2021,180005,East,False,False
+2021-08-22,Delta 2021,180010,East,False,False
+2021-08-22,Delta 2021,180011,East,True,False
+2021-08-22,Delta 2021,180013,West,False,False
+2021-08-22,Delta 2021,180016,West,False,False
+2021-08-22,Delta 2021,180017,West,False,False
+2021-08-22,Delta 2021,180020,East,True,False
+2021-08-22,Delta 2021,180027,West,True,False
+2021-08-22,Delta 2021,180029,East,False,False
+2021-08-22,Delta 2021,180035,East,True,False
+2021-08-22,Delta 2021,180038,West,True,False
+2021-08-22,Delta 2021,180043,East,True,False
+2021-08-22,Delta 2021,180044,East,False,False
+2021-08-22,Delta 2021,180045,East,False,True
+2021-08-22,Delta 2021,180048,East,False,False
+2021-08-22,Delta 2021,180049,East,False,False
+2021-08-22,Delta 2021,180050,East,True,False
+2021-08-22,Delta 2021,180051,West,True,False
+2021-08-22,Delta 2021,180056,West,True,False
+2021-08-22,Delta 2021,180067,East,False,False
+2021-08-22,Delta 2021,180070,West,False,False
+2021-08-22,Delta 2021,180078,East,False,False
+2021-08-22,Delta 2021,180080,East,True,False
+2021-08-22,Delta 2021,180101,East,False,False
+2021-08-22,Delta 2021,180102,West,True,False
+2021-08-22,Delta 2021,180103,East,False,False
+2021-08-22,Delta 2021,180116,West,True,False
+2021-08-22,Delta 2021,180124,West,True,False
+2021-08-22,Delta 2021,180127,East,False,False
+2021-08-22,Delta 2021,180128,East,False,False
+2021-08-22,Delta 2021,180130,West,False,False
+2021-08-22,Delta 2021,180132,East,True,False
+2021-08-22,Delta 2021,180139,East,False,False
+2021-08-22,Delta 2021,180141,West,False,False
+2021-08-22,Delta 2021,181328,East,True,False
+2021-08-22,Delta 2021,181329,East,False,False
+2021-08-29,Delta 2021,180001,East,True,False
+2021-08-29,Delta 2021,180002,East,True,False
+2021-08-29,Delta 2021,180004,West,True,False
+2021-08-29,Delta 2021,180005,East,False,False
+2021-08-29,Delta 2021,180010,East,False,False
+2021-08-29,Delta 2021,180011,East,True,False
+2021-08-29,Delta 2021,180013,West,True,False
+2021-08-29,Delta 2021,180016,West,True,False
+2021-08-29,Delta 2021,180017,West,True,False
+2021-08-29,Delta 2021,180020,East,True,False
+2021-08-29,Delta 2021,180025,West,True,False
+2021-08-29,Delta 2021,180027,West,True,False
+2021-08-29,Delta 2021,180029,East,True,False
+2021-08-29,Delta 2021,180035,East,True,False
+2021-08-29,Delta 2021,180038,West,True,False
+2021-08-29,Delta 2021,180040,West,True,False
+2021-08-29,Delta 2021,180044,East,True,False
+2021-08-29,Delta 2021,180045,East,True,False
+2021-08-29,Delta 2021,180048,East,True,False
+2021-08-29,Delta 2021,180049,East,False,False
+2021-08-29,Delta 2021,180051,West,True,False
+2021-08-29,Delta 2021,180056,West,True,False
+2021-08-29,Delta 2021,180064,East,False,False
+2021-08-29,Delta 2021,180067,East,False,False
+2021-08-29,Delta 2021,180069,East,False,False
+2021-08-29,Delta 2021,180078,East,False,False
+2021-08-29,Delta 2021,180080,East,True,False
+2021-08-29,Delta 2021,180087,East,True,False
+2021-08-29,Delta 2021,180093,West,True,False
+2021-08-29,Delta 2021,180101,East,True,False
+2021-08-29,Delta 2021,180102,West,True,False
+2021-08-29,Delta 2021,180103,East,False,False
+2021-08-29,Delta 2021,180104,West,True,False
+2021-08-29,Delta 2021,180115,East,True,False
+2021-08-29,Delta 2021,180116,West,True,False
+2021-08-29,Delta 2021,180124,West,True,False
+2021-08-29,Delta 2021,180127,East,True,False
+2021-08-29,Delta 2021,180128,East,False,False
+2021-08-29,Delta 2021,180130,West,True,False
+2021-08-29,Delta 2021,180132,East,True,False
+2021-08-29,Delta 2021,180139,East,False,False
+2021-08-29,Delta 2021,180141,West,True,False
+2021-08-29,Delta 2021,181328,East,True,False
+2021-09-05,Delta 2021,180001,East,True,False
+2021-09-05,Delta 2021,180002,East,True,False
+2021-09-05,Delta 2021,180004,West,True,False
+2021-09-05,Delta 2021,180005,East,False,False
+2021-09-05,Delta 2021,180010,East,True,False
+2021-09-05,Delta 2021,180011,East,True,False
+2021-09-05,Delta 2021,180013,West,True,False
+2021-09-05,Delta 2021,180017,West,True,False
+2021-09-05,Delta 2021,180020,East,True,False
+2021-09-05,Delta 2021,180025,West,True,False
+2021-09-05,Delta 2021,180027,West,True,False
+2021-09-05,Delta 2021,180029,East,True,False
+2021-09-05,Delta 2021,180035,East,True,False
+2021-09-05,Delta 2021,180038,West,True,False
+2021-09-05,Delta 2021,180040,West,True,False
+2021-09-05,Delta 2021,180045,East,True,False
+2021-09-05,Delta 2021,180048,East,True,False
+2021-09-05,Delta 2021,180049,East,True,False
+2021-09-05,Delta 2021,180050,East,True,False
+2021-09-05,Delta 2021,180056,West,True,False
+2021-09-05,Delta 2021,180067,East,True,False
+2021-09-05,Delta 2021,180069,East,False,False
+2021-09-05,Delta 2021,180070,West,True,False
+2021-09-05,Delta 2021,180078,East,False,False
+2021-09-05,Delta 2021,180080,East,True,False
+2021-09-05,Delta 2021,180087,East,True,False
+2021-09-05,Delta 2021,180088,West,True,False
+2021-09-05,Delta 2021,180101,East,True,False
+2021-09-05,Delta 2021,180102,West,True,False
+2021-09-05,Delta 2021,180103,East,True,False
+2021-09-05,Delta 2021,180104,West,True,False
+2021-09-05,Delta 2021,180116,West,True,False
+2021-09-05,Delta 2021,180124,West,True,False
+2021-09-05,Delta 2021,180127,East,True,False
+2021-09-05,Delta 2021,180130,West,True,False
+2021-09-05,Delta 2021,180132,East,True,False
+2021-09-05,Delta 2021,180138,West,True,False
+2021-09-05,Delta 2021,180139,East,False,False
+2021-09-05,Delta 2021,180141,West,True,False
+2021-09-05,Delta 2021,180143,East,True,False
+2021-09-05,Delta 2021,181328,East,True,False
+2021-09-12,Delta 2021,180001,East,True,False
+2021-09-12,Delta 2021,180002,East,True,False
+2021-09-12,Delta 2021,180004,West,True,False
+2021-09-12,Delta 2021,180005,East,False,False
+2021-09-12,Delta 2021,180011,East,True,False
+2021-09-12,Delta 2021,180013,West,True,False
+2021-09-12,Delta 2021,180016,West,False,True
+2021-09-12,Delta 2021,180017,West,True,False
+2021-09-12,Delta 2021,180018,East,False,False
+2021-09-12,Delta 2021,180019,East,False,False
+2021-09-12,Delta 2021,180020,East,True,False
+2021-09-12,Delta 2021,180027,West,True,False
+2021-09-12,Delta 2021,180029,East,True,False
+2021-09-12,Delta 2021,180035,East,True,False
+2021-09-12,Delta 2021,180038,West,True,False
+2021-09-12,Delta 2021,180040,West,True,False
+2021-09-12,Delta 2021,180044,East,False,False
+2021-09-12,Delta 2021,180045,East,True,False
+2021-09-12,Delta 2021,180048,East,False,False
+2021-09-12,Delta 2021,180049,East,False,False
+2021-09-12,Delta 2021,180050,East,True,False
+2021-09-12,Delta 2021,180051,West,True,False
+2021-09-12,Delta 2021,180056,West,True,False
+2021-09-12,Delta 2021,180064,East,False,False
+2021-09-12,Delta 2021,180067,East,False,False
+2021-09-12,Delta 2021,180069,East,False,False
+2021-09-12,Delta 2021,180070,West,True,False
+2021-09-12,Delta 2021,180078,East,False,False
+2021-09-12,Delta 2021,180080,East,True,False
+2021-09-12,Delta 2021,180087,East,True,False
+2021-09-12,Delta 2021,180088,West,True,False
+2021-09-12,Delta 2021,180101,East,False,False
+2021-09-12,Delta 2021,180102,West,True,False
+2021-09-12,Delta 2021,180103,East,False,False
+2021-09-12,Delta 2021,180104,West,True,False
+2021-09-12,Delta 2021,180115,East,False,False
+2021-09-12,Delta 2021,180116,West,True,False
+2021-09-12,Delta 2021,180124,West,True,False
+2021-09-12,Delta 2021,180127,East,False,False
+2021-09-12,Delta 2021,180130,West,True,False
+2021-09-12,Delta 2021,180132,East,True,False
+2021-09-12,Delta 2021,180139,East,False,False
+2021-09-12,Delta 2021,180141,West,True,False
+2021-09-12,Delta 2021,180143,East,False,False
+2021-09-12,Delta 2021,181328,East,True,False
+2021-09-12,Delta 2021,181329,East,False,False
+2021-09-19,Delta 2021,180001,East,False,False
+2021-09-19,Delta 2021,180002,East,True,False
+2021-09-19,Delta 2021,180004,West,True,False
+2021-09-19,Delta 2021,180005,East,False,False
+2021-09-19,Delta 2021,180010,East,False,False
+2021-09-19,Delta 2021,180011,East,True,False
+2021-09-19,Delta 2021,180013,West,True,False
+2021-09-19,Delta 2021,180016,West,False,False
+2021-09-19,Delta 2021,180017,West,True,False
+2021-09-19,Delta 2021,180019,East,False,False
+2021-09-19,Delta 2021,180020,East,True,False
+2021-09-19,Delta 2021,180027,West,False,False
+2021-09-19,Delta 2021,180029,East,True,False
+2021-09-19,Delta 2021,180035,East,False,False
+2021-09-19,Delta 2021,180038,West,True,False
+2021-09-19,Delta 2021,180040,West,False,False
+2021-09-19,Delta 2021,180044,East,True,False
+2021-09-19,Delta 2021,180045,East,False,False
+2021-09-19,Delta 2021,180048,East,False,False
+2021-09-19,Delta 2021,180049,East,False,False
+2021-09-19,Delta 2021,180050,East,True,False
+2021-09-19,Delta 2021,180051,West,True,False
+2021-09-19,Delta 2021,180056,West,True,False
+2021-09-19,Delta 2021,180066,West,True,False
+2021-09-19,Delta 2021,180067,East,False,False
+2021-09-19,Delta 2021,180069,East,False,False
+2021-09-19,Delta 2021,180070,West,False,False
+2021-09-19,Delta 2021,180078,East,False,False
+2021-09-19,Delta 2021,180080,East,True,False
+2021-09-19,Delta 2021,180087,East,False,True
+2021-09-19,Delta 2021,180088,West,False,False
+2021-09-19,Delta 2021,180101,East,False,False
+2021-09-19,Delta 2021,180102,West,False,False
+2021-09-19,Delta 2021,180103,East,False,False
+2021-09-19,Delta 2021,180104,West,False,False
+2021-09-19,Delta 2021,180124,West,True,False
+2021-09-19,Delta 2021,180127,East,False,False
+2021-09-19,Delta 2021,180128,East,False,False
+2021-09-19,Delta 2021,180130,West,False,False
+2021-09-19,Delta 2021,180132,East,True,False
+2021-09-19,Delta 2021,180139,East,True,False
+2021-09-19,Delta 2021,180141,West,False,False
+2021-09-19,Delta 2021,180143,East,False,False
+2021-09-19,Delta 2021,181328,East,True,False
+2021-09-26,Delta 2021,180001,East,False,False
+2021-09-26,Delta 2021,180002,East,False,False
+2021-09-26,Delta 2021,180004,West,True,False
+2021-09-26,Delta 2021,180005,East,False,False
+2021-09-26,Delta 2021,180010,East,False,False
+2021-09-26,Delta 2021,180011,East,False,False
+2021-09-26,Delta 2021,180013,West,False,False
+2021-09-26,Delta 2021,180017,West,False,False
+2021-09-26,Delta 2021,180020,East,False,False
+2021-09-26,Delta 2021,180027,West,False,False
+2021-09-26,Delta 2021,180029,East,False,False
+2021-09-26,Delta 2021,180035,East,False,False
+2021-09-26,Delta 2021,180038,West,True,False
+2021-09-26,Delta 2021,180040,West,False,False
+2021-09-26,Delta 2021,180044,East,False,False
+2021-09-26,Delta 2021,180045,East,False,False
+2021-09-26,Delta 2021,180048,East,False,False
+2021-09-26,Delta 2021,180049,East,False,False
+2021-09-26,Delta 2021,180051,West,True,False
+2021-09-26,Delta 2021,180056,West,True,False
+2021-09-26,Delta 2021,180064,East,False,False
+2021-09-26,Delta 2021,180066,West,True,False
+2021-09-26,Delta 2021,180067,East,False,False
+2021-09-26,Delta 2021,180069,East,False,False
+2021-09-26,Delta 2021,180070,West,False,False
+2021-09-26,Delta 2021,180078,East,False,False
+2021-09-26,Delta 2021,180080,East,False,False
+2021-09-26,Delta 2021,180087,East,False,True
+2021-09-26,Delta 2021,180088,West,False,False
+2021-09-26,Delta 2021,180101,East,False,False
+2021-09-26,Delta 2021,180103,East,False,False
+2021-09-26,Delta 2021,180124,West,True,False
+2021-09-26,Delta 2021,180127,East,False,False
+2021-09-26,Delta 2021,180128,East,False,False
+2021-09-26,Delta 2021,180130,West,False,False
+2021-09-26,Delta 2021,180132,East,True,False
+2021-09-26,Delta 2021,180141,West,False,False
+2021-09-26,Delta 2021,180143,East,False,False
+2021-10-03,Delta 2021,180001,East,True,False
+2021-10-03,Delta 2021,180002,East,True,False
+2021-10-03,Delta 2021,180005,East,False,False
+2021-10-03,Delta 2021,180013,West,False,False
+2021-10-03,Delta 2021,180017,West,False,False
+2021-10-03,Delta 2021,180020,East,True,False
+2021-10-03,Delta 2021,180027,West,True,False
+2021-10-03,Delta 2021,180029,East,True,False
+2021-10-03,Delta 2021,180035,East,True,False
+2021-10-03,Delta 2021,180038,West,True,False
+2021-10-03,Delta 2021,180040,West,False,False
+2021-10-03,Delta 2021,180045,East,True,False
+2021-10-03,Delta 2021,180050,East,True,False
+2021-10-03,Delta 2021,180051,West,True,False
+2021-10-03,Delta 2021,180056,West,True,False
+2021-10-03,Delta 2021,180067,East,False,False
+2021-10-03,Delta 2021,180069,East,False,False
+2021-10-03,Delta 2021,180070,West,False,False
+2021-10-03,Delta 2021,180078,East,False,False
+2021-10-03,Delta 2021,180080,East,True,False
+2021-10-03,Delta 2021,180087,East,False,False
+2021-10-03,Delta 2021,180088,West,False,False
+2021-10-03,Delta 2021,180101,East,False,False
+2021-10-03,Delta 2021,180102,West,True,False
+2021-10-03,Delta 2021,180103,East,False,False
+2021-10-03,Delta 2021,180124,West,True,False
+2021-10-03,Delta 2021,180127,East,False,False
+2021-10-03,Delta 2021,180128,East,False,False
+2021-10-03,Delta 2021,180130,West,False,False
+2021-10-03,Delta 2021,180132,East,False,False
+2021-10-03,Delta 2021,180141,West,False,False
+2021-10-03,Delta 2021,180143,East,False,False
+2021-10-10,Delta 2021,180001,East,True,False
+2021-10-10,Delta 2021,180002,East,False,False
+2021-10-10,Delta 2021,180005,East,False,False
+2021-10-10,Delta 2021,180010,East,False,True
+2021-10-10,Delta 2021,180013,West,False,False
+2021-10-10,Delta 2021,180017,West,False,False
+2021-10-10,Delta 2021,180027,West,False,False
+2021-10-10,Delta 2021,180029,East,False,False
+2021-10-10,Delta 2021,180035,East,True,False
+2021-10-10,Delta 2021,180038,West,False,False
+2021-10-10,Delta 2021,180040,West,False,False
+2021-10-10,Delta 2021,180044,East,True,False
+2021-10-10,Delta 2021,180045,East,True,False
+2021-10-10,Delta 2021,180048,East,False,False
+2021-10-10,Delta 2021,180049,East,False,False
+2021-10-10,Delta 2021,180050,East,False,False
+2021-10-10,Delta 2021,180051,West,False,False
+2021-10-10,Delta 2021,180056,West,False,False
+2021-10-10,Delta 2021,180064,East,True,False
+2021-10-10,Delta 2021,180067,East,False,True
+2021-10-10,Delta 2021,180069,East,False,False
+2021-10-10,Delta 2021,180078,East,False,False
+2021-10-10,Delta 2021,180087,East,False,True
+2021-10-10,Delta 2021,180092,East,True,False
+2021-10-10,Delta 2021,180102,West,False,False
+2021-10-10,Delta 2021,180103,East,False,True
+2021-10-10,Delta 2021,180127,East,False,True
+2021-10-10,Delta 2021,180128,East,False,False
+2021-10-10,Delta 2021,180130,West,False,False
+2021-10-10,Delta 2021,180132,East,False,False
+2021-10-10,Delta 2021,180139,East,False,False
+2021-10-10,Delta 2021,180141,West,False,False
+2021-10-10,Delta 2021,180143,East,True,False
+2021-10-17,Delta 2021,180001,East,True,False
+2021-10-17,Delta 2021,180005,East,False,False
+2021-10-17,Delta 2021,180010,East,False,False
+2021-10-17,Delta 2021,180013,West,False,False
+2021-10-17,Delta 2021,180016,West,False,False
+2021-10-17,Delta 2021,180017,West,False,False
+2021-10-17,Delta 2021,180018,East,False,False
+2021-10-17,Delta 2021,180020,East,False,False
+2021-10-17,Delta 2021,180027,West,False,False
+2021-10-17,Delta 2021,180029,East,False,False
+2021-10-17,Delta 2021,180035,East,True,False
+2021-10-17,Delta 2021,180038,West,False,False
+2021-10-17,Delta 2021,180040,West,False,False
+2021-10-17,Delta 2021,180045,East,True,False
+2021-10-17,Delta 2021,180050,East,False,False
+2021-10-17,Delta 2021,180056,West,False,False
+2021-10-17,Delta 2021,180067,East,False,False
+2021-10-17,Delta 2021,180069,East,False,False
+2021-10-17,Delta 2021,180070,West,False,False
+2021-10-17,Delta 2021,180078,East,False,False
+2021-10-17,Delta 2021,180080,East,False,False
+2021-10-17,Delta 2021,180101,East,False,False
+2021-10-17,Delta 2021,180102,West,False,False
+2021-10-17,Delta 2021,180103,East,False,False
+2021-10-17,Delta 2021,180127,East,False,False
+2021-10-17,Delta 2021,180128,East,False,False
+2021-10-17,Delta 2021,180130,West,False,False
+2021-10-17,Delta 2021,180132,East,False,False
+2021-10-17,Delta 2021,180141,West,False,False
+2021-10-24,Delta 2021,180001,East,True,False
+2021-10-24,Delta 2021,180005,East,False,False
+2021-10-24,Delta 2021,180013,West,False,False
+2021-10-24,Delta 2021,180018,East,False,False
+2021-10-24,Delta 2021,180027,West,False,False
+2021-10-24,Delta 2021,180029,East,False,False
+2021-10-24,Delta 2021,180035,East,True,False
+2021-10-24,Delta 2021,180038,West,False,False
+2021-10-24,Delta 2021,180040,West,False,False
+2021-10-24,Delta 2021,180044,East,True,False
+2021-10-24,Delta 2021,180045,East,True,False
+2021-10-24,Delta 2021,180051,West,False,False
+2021-10-24,Delta 2021,180056,West,False,False
+2021-10-24,Delta 2021,180067,East,False,False
+2021-10-24,Delta 2021,180069,East,False,False
+2021-10-24,Delta 2021,180070,West,False,False
+2021-10-24,Delta 2021,180101,East,False,False
+2021-10-24,Delta 2021,180102,West,False,False
+2021-10-24,Delta 2021,180103,East,False,False
+2021-10-24,Delta 2021,180127,East,False,False
+2021-10-24,Delta 2021,180130,West,False,False
+2021-10-24,Delta 2021,180132,East,False,False
+2021-10-24,Delta 2021,180141,West,False,False
+2021-10-24,Delta 2021,180143,East,False,False
+2021-10-31,Delta 2021,180001,East,True,False
+2021-10-31,Delta 2021,180005,East,False,False
+2021-10-31,Delta 2021,180013,West,False,False
+2021-10-31,Delta 2021,180017,West,False,False
+2021-10-31,Delta 2021,180020,East,True,False
+2021-10-31,Delta 2021,180027,West,True,False
+2021-10-31,Delta 2021,180029,East,True,False
+2021-10-31,Delta 2021,180035,East,True,False
+2021-10-31,Delta 2021,180040,West,False,False
+2021-10-31,Delta 2021,180045,East,True,False
+2021-10-31,Delta 2021,180051,West,False,False
+2021-10-31,Delta 2021,180056,West,True,False
+2021-10-31,Delta 2021,180067,East,False,False
+2021-10-31,Delta 2021,180078,East,False,False
+2021-10-31,Delta 2021,180080,East,True,False
+2021-10-31,Delta 2021,180093,West,True,False
+2021-10-31,Delta 2021,180101,East,False,False
+2021-10-31,Delta 2021,180102,West,True,False
+2021-10-31,Delta 2021,180103,East,False,False
+2021-10-31,Delta 2021,180127,East,False,False
+2021-10-31,Delta 2021,180128,East,False,False
+2021-10-31,Delta 2021,180139,East,True,False
+2021-11-07,Delta 2021,180001,East,True,False
+2021-11-07,Delta 2021,180005,East,False,False
+2021-11-07,Delta 2021,180010,East,False,False
+2021-11-07,Delta 2021,180013,West,False,False
+2021-11-07,Delta 2021,180017,West,False,False
+2021-11-07,Delta 2021,180027,West,False,False
+2021-11-07,Delta 2021,180029,East,True,False
+2021-11-07,Delta 2021,180035,East,True,False
+2021-11-07,Delta 2021,180038,West,True,False
+2021-11-07,Delta 2021,180040,West,False,False
+2021-11-07,Delta 2021,180045,East,True,False
+2021-11-07,Delta 2021,180050,East,True,False
+2021-11-07,Delta 2021,180056,West,True,False
+2021-11-07,Delta 2021,180067,East,False,False
+2021-11-07,Delta 2021,180070,West,False,False
+2021-11-07,Delta 2021,180078,East,False,False
+2021-11-07,Delta 2021,180080,East,True,False
+2021-11-07,Delta 2021,180093,West,False,False
+2021-11-07,Delta 2021,180101,East,False,False
+2021-11-07,Delta 2021,180102,West,True,False
+2021-11-07,Delta 2021,180103,East,False,False
+2021-11-07,Delta 2021,180128,East,False,False
+2021-11-07,Delta 2021,180130,West,False,False
+2021-11-07,Delta 2021,180141,West,False,False
+2021-11-14,Delta 2021,180001,East,True,False
+2021-11-14,Delta 2021,180002,East,True,False
+2021-11-14,Delta 2021,180005,East,True,False
+2021-11-14,Delta 2021,180010,East,False,False
+2021-11-14,Delta 2021,180013,West,False,False
+2021-11-14,Delta 2021,180017,West,True,False
+2021-11-14,Delta 2021,180019,East,False,False
+2021-11-14,Delta 2021,180027,West,False,False
+2021-11-14,Delta 2021,180029,East,False,False
+2021-11-14,Delta 2021,180035,East,True,False
+2021-11-14,Delta 2021,180040,West,False,False
+2021-11-14,Delta 2021,180045,East,True,False
+2021-11-14,Delta 2021,180056,West,True,False
+2021-11-14,Delta 2021,180067,East,False,False
+2021-11-14,Delta 2021,180070,West,False,False
+2021-11-14,Delta 2021,180078,East,True,False
+2021-11-14,Delta 2021,180093,West,False,False
+2021-11-14,Delta 2021,180101,East,False,False
+2021-11-14,Delta 2021,180102,West,False,False
+2021-11-14,Delta 2021,180103,East,False,False
+2021-11-14,Delta 2021,180104,West,False,False
+2021-11-14,Delta 2021,180127,East,False,False
+2021-11-14,Delta 2021,180128,East,True,False
+2021-11-14,Delta 2021,180130,West,False,False
+2021-11-14,Delta 2021,180132,East,False,False
+2021-11-14,Delta 2021,180141,West,False,False
+2021-11-21,,180001,East,True,False
+2021-11-21,,180002,East,True,False
+2021-11-21,,180005,East,False,False
+2021-11-21,,180013,West,False,False
+2021-11-21,,180017,West,False,False
+2021-11-21,,180019,East,False,False
+2021-11-21,,180020,East,False,False
+2021-11-21,,180027,West,False,False
+2021-11-21,,180029,East,False,False
+2021-11-21,,180035,East,True,False
+2021-11-21,,180040,West,False,False
+2021-11-21,,180045,East,True,False
+2021-11-21,,180056,West,True,False
+2021-11-21,,180064,East,False,False
+2021-11-21,,180067,East,False,False
+2021-11-21,,180078,East,False,False
+2021-11-21,,180093,West,False,False
+2021-11-21,,180101,East,False,False
+2021-11-21,,180102,West,False,False
+2021-11-21,,180103,East,False,False
+2021-11-21,,180127,East,False,False
+2021-11-21,,180130,West,False,False
+2021-11-21,,180132,East,False,False
+2021-11-21,,180141,West,False,False
+2021-11-28,,180001,East,True,False
+2021-11-28,,180013,West,True,False
+2021-11-28,,180017,West,False,True
+2021-11-28,,180020,East,True,False
+2021-11-28,,180027,West,False,False
+2021-11-28,,180029,East,True,False
+2021-11-28,,180035,East,True,False
+2021-11-28,,180038,West,True,False
+2021-11-28,,180040,West,False,False
+2021-11-28,,180045,East,False,True
+2021-11-28,,180050,East,True,False
+2021-11-28,,180051,West,True,False
+2021-11-28,,180056,West,True,False
+2021-11-28,,180064,East,False,False
+2021-11-28,,180067,East,False,False
+2021-11-28,,180069,East,False,False
+2021-11-28,,180070,West,False,True
+2021-11-28,,180078,East,False,False
+2021-11-28,,180080,East,False,False
+2021-11-28,,180088,West,False,False
+2021-11-28,,180092,East,False,False
+2021-11-28,,180093,West,True,False
+2021-11-28,,180101,East,False,False
+2021-11-28,,180102,West,False,False
+2021-11-28,,180103,East,False,False
+2021-11-28,,180104,West,False,False
+2021-11-28,,180124,West,True,False
+2021-11-28,,180127,East,False,False
+2021-11-28,,180128,East,False,False
+2021-11-28,,180130,West,False,False
+2021-11-28,,180132,East,False,False
+2021-11-28,,180141,West,False,False
+2021-12-05,,180001,East,True,False
+2021-12-05,,180005,East,False,False
+2021-12-05,,180010,East,False,False
+2021-12-05,,180012,West,False,True
+2021-12-05,,180013,West,True,False
+2021-12-05,,180016,West,False,True
+2021-12-05,,180017,West,False,True
+2021-12-05,,180018,East,False,False
+2021-12-05,,180020,East,False,False
+2021-12-05,,180027,West,True,False
+2021-12-05,,180029,East,False,False
+2021-12-05,,180035,East,True,False
+2021-12-05,,180038,West,True,False
+2021-12-05,,180040,West,False,True
+2021-12-05,,180045,East,True,False
+2021-12-05,,180050,East,False,False
+2021-12-05,,180056,West,True,False
+2021-12-05,,180064,East,False,False
+2021-12-05,,180067,East,False,False
+2021-12-05,,180069,East,False,False
+2021-12-05,,180078,East,False,False
+2021-12-05,,180080,East,False,False
+2021-12-05,,180088,West,False,True
+2021-12-05,,180101,East,False,False
+2021-12-05,,180102,West,True,False
+2021-12-05,,180103,East,False,False
+2021-12-05,,180104,West,True,False
+2021-12-05,,180127,East,False,False
+2021-12-05,,180128,East,False,False
+2021-12-05,,180130,West,False,True
+2021-12-05,,180132,East,False,False
+2021-12-05,,180141,West,False,True
+2021-12-12,Omicron 2021-22,180001,East,True,False
+2021-12-12,Omicron 2021-22,180002,East,True,False
+2021-12-12,Omicron 2021-22,180005,East,False,False
+2021-12-12,Omicron 2021-22,180013,West,True,False
+2021-12-12,Omicron 2021-22,180016,West,False,True
+2021-12-12,Omicron 2021-22,180017,West,True,False
+2021-12-12,Omicron 2021-22,180018,East,False,False
+2021-12-12,Omicron 2021-22,180019,East,False,False
+2021-12-12,Omicron 2021-22,180020,East,False,False
+2021-12-12,Omicron 2021-22,180025,West,False,True
+2021-12-12,Omicron 2021-22,180027,West,True,False
+2021-12-12,Omicron 2021-22,180029,East,False,False
+2021-12-12,Omicron 2021-22,180035,East,True,False
+2021-12-12,Omicron 2021-22,180038,West,True,False
+2021-12-12,Omicron 2021-22,180040,West,True,False
+2021-12-12,Omicron 2021-22,180045,East,True,False
+2021-12-12,Omicron 2021-22,180050,East,False,False
+2021-12-12,Omicron 2021-22,180056,West,True,False
+2021-12-12,Omicron 2021-22,180064,East,False,False
+2021-12-12,Omicron 2021-22,180067,East,False,False
+2021-12-12,Omicron 2021-22,180070,West,True,False
+2021-12-12,Omicron 2021-22,180078,East,False,False
+2021-12-12,Omicron 2021-22,180080,East,False,False
+2021-12-12,Omicron 2021-22,180088,West,True,False
+2021-12-12,Omicron 2021-22,180092,East,False,False
+2021-12-12,Omicron 2021-22,180093,West,True,False
+2021-12-12,Omicron 2021-22,180101,East,False,False
+2021-12-12,Omicron 2021-22,180102,West,True,False
+2021-12-12,Omicron 2021-22,180103,East,False,False
+2021-12-12,Omicron 2021-22,180104,West,True,False
+2021-12-12,Omicron 2021-22,180116,West,True,False
+2021-12-12,Omicron 2021-22,180124,West,True,False
+2021-12-12,Omicron 2021-22,180127,East,False,False
+2021-12-12,Omicron 2021-22,180128,East,False,False
+2021-12-12,Omicron 2021-22,180130,West,True,False
+2021-12-12,Omicron 2021-22,180132,East,False,False
+2021-12-12,Omicron 2021-22,180139,East,False,False
+2021-12-12,Omicron 2021-22,180141,West,True,False
+2021-12-19,Omicron 2021-22,180001,East,True,False
+2021-12-19,Omicron 2021-22,180002,East,False,False
+2021-12-19,Omicron 2021-22,180004,West,True,False
+2021-12-19,Omicron 2021-22,180005,East,False,False
+2021-12-19,Omicron 2021-22,180013,West,True,False
+2021-12-19,Omicron 2021-22,180016,West,False,True
+2021-12-19,Omicron 2021-22,180017,West,True,False
+2021-12-19,Omicron 2021-22,180027,West,True,False
+2021-12-19,Omicron 2021-22,180029,East,False,False
+2021-12-19,Omicron 2021-22,180035,East,True,False
+2021-12-19,Omicron 2021-22,180038,West,True,False
+2021-12-19,Omicron 2021-22,180040,West,False,True
+2021-12-19,Omicron 2021-22,180045,East,True,False
+2021-12-19,Omicron 2021-22,180050,East,False,False
+2021-12-19,Omicron 2021-22,180056,West,True,False
+2021-12-19,Omicron 2021-22,180064,East,False,False
+2021-12-19,Omicron 2021-22,180067,East,False,False
+2021-12-19,Omicron 2021-22,180070,West,True,False
+2021-12-19,Omicron 2021-22,180078,East,False,False
+2021-12-19,Omicron 2021-22,180080,East,False,False
+2021-12-19,Omicron 2021-22,180093,West,True,False
+2021-12-19,Omicron 2021-22,180101,East,False,False
+2021-12-19,Omicron 2021-22,180102,West,True,False
+2021-12-19,Omicron 2021-22,180103,East,False,False
+2021-12-19,Omicron 2021-22,180104,West,True,False
+2021-12-19,Omicron 2021-22,180124,West,True,False
+2021-12-19,Omicron 2021-22,180127,East,False,False
+2021-12-19,Omicron 2021-22,180128,East,False,False
+2021-12-19,Omicron 2021-22,180132,East,False,False
+2021-12-19,Omicron 2021-22,180141,West,False,True
+2021-12-26,Omicron 2021-22,180001,East,True,False
+2021-12-26,Omicron 2021-22,180004,West,True,False
+2021-12-26,Omicron 2021-22,180005,East,False,False
+2021-12-26,Omicron 2021-22,180012,West,False,False
+2021-12-26,Omicron 2021-22,180013,West,True,False
+2021-12-26,Omicron 2021-22,180016,West,False,False
+2021-12-26,Omicron 2021-22,180017,West,True,False
+2021-12-26,Omicron 2021-22,180018,East,False,False
+2021-12-26,Omicron 2021-22,180019,East,False,False
+2021-12-26,Omicron 2021-22,180020,East,False,False
+2021-12-26,Omicron 2021-22,180027,West,True,False
+2021-12-26,Omicron 2021-22,180029,East,False,False
+2021-12-26,Omicron 2021-22,180035,East,True,False
+2021-12-26,Omicron 2021-22,180038,West,True,False
+2021-12-26,Omicron 2021-22,180040,West,False,False
+2021-12-26,Omicron 2021-22,180044,East,True,False
+2021-12-26,Omicron 2021-22,180045,East,False,True
+2021-12-26,Omicron 2021-22,180048,East,False,False
+2021-12-26,Omicron 2021-22,180050,East,False,False
+2021-12-26,Omicron 2021-22,180051,West,True,False
+2021-12-26,Omicron 2021-22,180056,West,True,False
+2021-12-26,Omicron 2021-22,180064,East,False,False
+2021-12-26,Omicron 2021-22,180067,East,False,False
+2021-12-26,Omicron 2021-22,180070,West,True,False
+2021-12-26,Omicron 2021-22,180078,East,False,False
+2021-12-26,Omicron 2021-22,180080,East,False,False
+2021-12-26,Omicron 2021-22,180087,East,True,False
+2021-12-26,Omicron 2021-22,180088,West,False,False
+2021-12-26,Omicron 2021-22,180093,West,True,False
+2021-12-26,Omicron 2021-22,180101,East,False,False
+2021-12-26,Omicron 2021-22,180102,West,True,False
+2021-12-26,Omicron 2021-22,180103,East,False,False
+2021-12-26,Omicron 2021-22,180104,West,True,False
+2021-12-26,Omicron 2021-22,180116,West,True,False
+2021-12-26,Omicron 2021-22,180124,West,True,False
+2021-12-26,Omicron 2021-22,180127,East,False,False
+2021-12-26,Omicron 2021-22,180128,East,False,False
+2021-12-26,Omicron 2021-22,180130,West,False,False
+2021-12-26,Omicron 2021-22,180132,East,False,False
+2021-12-26,Omicron 2021-22,180141,West,False,False
+2022-01-02,Omicron 2021-22,180001,East,True,False
+2022-01-02,Omicron 2021-22,180005,East,False,False
+2022-01-02,Omicron 2021-22,180012,West,True,False
+2022-01-02,Omicron 2021-22,180013,West,True,False
+2022-01-02,Omicron 2021-22,180016,West,False,True
+2022-01-02,Omicron 2021-22,180017,West,True,False
+2022-01-02,Omicron 2021-22,180018,East,False,False
+2022-01-02,Omicron 2021-22,180019,East,False,False
+2022-01-02,Omicron 2021-22,180020,East,False,False
+2022-01-02,Omicron 2021-22,180025,West,True,False
+2022-01-02,Omicron 2021-22,180027,West,True,False
+2022-01-02,Omicron 2021-22,180029,East,False,False
+2022-01-02,Omicron 2021-22,180035,East,True,False
+2022-01-02,Omicron 2021-22,180038,West,True,False
+2022-01-02,Omicron 2021-22,180040,West,True,False
+2022-01-02,Omicron 2021-22,180045,East,True,False
+2022-01-02,Omicron 2021-22,180048,East,False,False
+2022-01-02,Omicron 2021-22,180050,East,False,False
+2022-01-02,Omicron 2021-22,180051,West,True,False
+2022-01-02,Omicron 2021-22,180056,West,True,False
+2022-01-02,Omicron 2021-22,180064,East,False,False
+2022-01-02,Omicron 2021-22,180067,East,False,False
+2022-01-02,Omicron 2021-22,180069,East,False,False
+2022-01-02,Omicron 2021-22,180070,West,True,False
+2022-01-02,Omicron 2021-22,180078,East,False,False
+2022-01-02,Omicron 2021-22,180080,East,False,False
+2022-01-02,Omicron 2021-22,180093,West,True,False
+2022-01-02,Omicron 2021-22,180101,East,False,False
+2022-01-02,Omicron 2021-22,180102,West,True,False
+2022-01-02,Omicron 2021-22,180103,East,False,False
+2022-01-02,Omicron 2021-22,180104,West,True,False
+2022-01-02,Omicron 2021-22,180124,West,True,False
+2022-01-02,Omicron 2021-22,180127,East,False,False
+2022-01-02,Omicron 2021-22,180128,East,False,False
+2022-01-02,Omicron 2021-22,180130,West,True,False
+2022-01-02,Omicron 2021-22,180132,East,False,False
+2022-01-02,Omicron 2021-22,180141,West,True,False
+2022-01-09,Omicron 2021-22,180001,East,True,False
+2022-01-09,Omicron 2021-22,180004,West,True,False
+2022-01-09,Omicron 2021-22,180005,East,False,False
+2022-01-09,Omicron 2021-22,180012,West,False,True
+2022-01-09,Omicron 2021-22,180013,West,True,False
+2022-01-09,Omicron 2021-22,180016,West,False,True
+2022-01-09,Omicron 2021-22,180017,West,True,False
+2022-01-09,Omicron 2021-22,180018,East,False,False
+2022-01-09,Omicron 2021-22,180020,East,False,False
+2022-01-09,Omicron 2021-22,180027,West,False,False
+2022-01-09,Omicron 2021-22,180029,East,False,False
+2022-01-09,Omicron 2021-22,180035,East,True,False
+2022-01-09,Omicron 2021-22,180038,West,True,False
+2022-01-09,Omicron 2021-22,180040,West,False,True
+2022-01-09,Omicron 2021-22,180045,East,True,False
+2022-01-09,Omicron 2021-22,180049,East,False,False
+2022-01-09,Omicron 2021-22,180050,East,False,False
+2022-01-09,Omicron 2021-22,180051,West,True,False
+2022-01-09,Omicron 2021-22,180056,West,True,False
+2022-01-09,Omicron 2021-22,180067,East,False,False
+2022-01-09,Omicron 2021-22,180069,East,False,False
+2022-01-09,Omicron 2021-22,180070,West,True,False
+2022-01-09,Omicron 2021-22,180078,East,False,False
+2022-01-09,Omicron 2021-22,180080,East,False,False
+2022-01-09,Omicron 2021-22,180087,East,True,False
+2022-01-09,Omicron 2021-22,180088,West,False,True
+2022-01-09,Omicron 2021-22,180093,West,True,False
+2022-01-09,Omicron 2021-22,180101,East,False,False
+2022-01-09,Omicron 2021-22,180102,West,False,False
+2022-01-09,Omicron 2021-22,180103,East,False,False
+2022-01-09,Omicron 2021-22,180124,West,True,False
+2022-01-09,Omicron 2021-22,180127,East,False,False
+2022-01-09,Omicron 2021-22,180128,East,False,False
+2022-01-09,Omicron 2021-22,180130,West,False,True
+2022-01-09,Omicron 2021-22,180132,East,False,False
+2022-01-09,Omicron 2021-22,180141,West,False,True
+2022-01-16,Omicron 2021-22,180001,East,True,False
+2022-01-16,Omicron 2021-22,180002,East,True,False
+2022-01-16,Omicron 2021-22,180004,West,False,False
+2022-01-16,Omicron 2021-22,180005,East,False,False
+2022-01-16,Omicron 2021-22,180013,West,True,False
+2022-01-16,Omicron 2021-22,180016,West,False,False
+2022-01-16,Omicron 2021-22,180017,West,False,True
+2022-01-16,Omicron 2021-22,180019,East,False,False
+2022-01-16,Omicron 2021-22,180020,East,False,False
+2022-01-16,Omicron 2021-22,180025,West,False,False
+2022-01-16,Omicron 2021-22,180027,West,False,False
+2022-01-16,Omicron 2021-22,180029,East,False,False
+2022-01-16,Omicron 2021-22,180035,East,True,False
+2022-01-16,Omicron 2021-22,180040,West,False,False
+2022-01-16,Omicron 2021-22,180043,East,False,False
+2022-01-16,Omicron 2021-22,180045,East,False,True
+2022-01-16,Omicron 2021-22,180048,East,False,False
+2022-01-16,Omicron 2021-22,180050,East,False,False
+2022-01-16,Omicron 2021-22,180051,West,False,False
+2022-01-16,Omicron 2021-22,180056,West,True,False
+2022-01-16,Omicron 2021-22,180067,East,False,False
+2022-01-16,Omicron 2021-22,180069,East,False,False
+2022-01-16,Omicron 2021-22,180070,West,False,True
+2022-01-16,Omicron 2021-22,180078,East,False,False
+2022-01-16,Omicron 2021-22,180080,East,False,False
+2022-01-16,Omicron 2021-22,180088,West,False,False
+2022-01-16,Omicron 2021-22,180101,East,False,False
+2022-01-16,Omicron 2021-22,180102,West,False,False
+2022-01-16,Omicron 2021-22,180103,East,False,False
+2022-01-16,Omicron 2021-22,180104,West,False,False
+2022-01-16,Omicron 2021-22,180124,West,True,False
+2022-01-16,Omicron 2021-22,180127,East,False,False
+2022-01-16,Omicron 2021-22,180128,East,False,False
+2022-01-16,Omicron 2021-22,180130,West,False,False
+2022-01-16,Omicron 2021-22,180132,East,False,False
+2022-01-16,Omicron 2021-22,180141,West,False,False
+2022-01-23,Omicron 2021-22,180001,East,True,False
+2022-01-23,Omicron 2021-22,180002,East,True,False
+2022-01-23,Omicron 2021-22,180004,West,False,False
+2022-01-23,Omicron 2021-22,180005,East,False,False
+2022-01-23,Omicron 2021-22,180013,West,False,False
+2022-01-23,Omicron 2021-22,180016,West,False,False
+2022-01-23,Omicron 2021-22,180017,West,False,False
+2022-01-23,Omicron 2021-22,180020,East,False,False
+2022-01-23,Omicron 2021-22,180024,East,False,False
+2022-01-23,Omicron 2021-22,180027,West,False,False
+2022-01-23,Omicron 2021-22,180029,East,False,False
+2022-01-23,Omicron 2021-22,180035,East,True,False
+2022-01-23,Omicron 2021-22,180040,West,False,False
+2022-01-23,Omicron 2021-22,180045,East,True,False
+2022-01-23,Omicron 2021-22,180049,East,False,False
+2022-01-23,Omicron 2021-22,180050,East,False,False
+2022-01-23,Omicron 2021-22,180051,West,False,False
+2022-01-23,Omicron 2021-22,180056,West,False,False
+2022-01-23,Omicron 2021-22,180067,East,False,False
+2022-01-23,Omicron 2021-22,180070,West,False,False
+2022-01-23,Omicron 2021-22,180078,East,False,False
+2022-01-23,Omicron 2021-22,180080,East,False,False
+2022-01-23,Omicron 2021-22,180088,West,False,False
+2022-01-23,Omicron 2021-22,180092,East,False,False
+2022-01-23,Omicron 2021-22,180093,West,False,False
+2022-01-23,Omicron 2021-22,180101,East,False,False
+2022-01-23,Omicron 2021-22,180102,West,False,False
+2022-01-23,Omicron 2021-22,180103,East,False,False
+2022-01-23,Omicron 2021-22,180104,West,False,False
+2022-01-23,Omicron 2021-22,180127,East,False,False
+2022-01-23,Omicron 2021-22,180128,East,False,False
+2022-01-23,Omicron 2021-22,180130,West,False,False
+2022-01-23,Omicron 2021-22,180132,East,False,False
+2022-01-23,Omicron 2021-22,180141,West,False,False
+2022-01-23,Omicron 2021-22,180154,East,False,False
+2022-01-23,Omicron 2021-22,181328,East,False,False
+2022-01-30,Omicron 2021-22,180001,East,True,False
+2022-01-30,Omicron 2021-22,180002,East,False,False
+2022-01-30,Omicron 2021-22,180005,East,False,False
+2022-01-30,Omicron 2021-22,180013,West,True,False
+2022-01-30,Omicron 2021-22,180016,West,False,False
+2022-01-30,Omicron 2021-22,180017,West,False,True
+2022-01-30,Omicron 2021-22,180020,East,False,False
+2022-01-30,Omicron 2021-22,180025,West,False,False
+2022-01-30,Omicron 2021-22,180027,West,True,False
+2022-01-30,Omicron 2021-22,180029,East,False,False
+2022-01-30,Omicron 2021-22,180035,East,True,False
+2022-01-30,Omicron 2021-22,180040,West,False,False
+2022-01-30,Omicron 2021-22,180045,East,False,True
+2022-01-30,Omicron 2021-22,180049,East,False,False
+2022-01-30,Omicron 2021-22,180050,East,False,False
+2022-01-30,Omicron 2021-22,180051,West,True,False
+2022-01-30,Omicron 2021-22,180056,West,True,False
+2022-01-30,Omicron 2021-22,180064,East,False,False
+2022-01-30,Omicron 2021-22,180067,East,False,False
+2022-01-30,Omicron 2021-22,180069,East,False,False
+2022-01-30,Omicron 2021-22,180078,East,False,False
+2022-01-30,Omicron 2021-22,180080,East,False,False
+2022-01-30,Omicron 2021-22,180088,West,False,False
+2022-01-30,Omicron 2021-22,180092,East,False,False
+2022-01-30,Omicron 2021-22,180101,East,False,False
+2022-01-30,Omicron 2021-22,180102,West,True,False
+2022-01-30,Omicron 2021-22,180103,East,False,False
+2022-01-30,Omicron 2021-22,180104,West,True,False
+2022-01-30,Omicron 2021-22,180116,West,True,False
+2022-01-30,Omicron 2021-22,180124,West,True,False
+2022-01-30,Omicron 2021-22,180127,East,False,False
+2022-01-30,Omicron 2021-22,180128,East,False,False
+2022-01-30,Omicron 2021-22,180132,East,False,False
+2022-01-30,Omicron 2021-22,180139,East,False,False
+2022-01-30,Omicron 2021-22,180141,West,False,False
+2022-02-06,Omicron 2021-22,180001,East,True,False
+2022-02-06,Omicron 2021-22,180002,East,False,False
+2022-02-06,Omicron 2021-22,180005,East,False,False
+2022-02-06,Omicron 2021-22,180013,West,False,False
+2022-02-06,Omicron 2021-22,180016,West,False,False
+2022-02-06,Omicron 2021-22,180017,West,False,False
+2022-02-06,Omicron 2021-22,180020,East,False,False
+2022-02-06,Omicron 2021-22,180025,West,False,False
+2022-02-06,Omicron 2021-22,180027,West,True,False
+2022-02-06,Omicron 2021-22,180029,East,False,False
+2022-02-06,Omicron 2021-22,180035,East,True,False
+2022-02-06,Omicron 2021-22,180040,West,False,False
+2022-02-06,Omicron 2021-22,180045,East,True,False
+2022-02-06,Omicron 2021-22,180049,East,False,False
+2022-02-06,Omicron 2021-22,180050,East,False,False
+2022-02-06,Omicron 2021-22,180051,West,False,False
+2022-02-06,Omicron 2021-22,180056,West,False,False
+2022-02-06,Omicron 2021-22,180064,East,False,False
+2022-02-06,Omicron 2021-22,180067,East,False,False
+2022-02-06,Omicron 2021-22,180070,West,False,False
+2022-02-06,Omicron 2021-22,180078,East,False,False
+2022-02-06,Omicron 2021-22,180080,East,False,False
+2022-02-06,Omicron 2021-22,180087,East,False,True
+2022-02-06,Omicron 2021-22,180092,East,False,False
+2022-02-06,Omicron 2021-22,180101,East,False,False
+2022-02-06,Omicron 2021-22,180102,West,True,False
+2022-02-06,Omicron 2021-22,180103,East,False,False
+2022-02-06,Omicron 2021-22,180104,West,True,False
+2022-02-06,Omicron 2021-22,180124,West,True,False
+2022-02-06,Omicron 2021-22,180127,East,False,False
+2022-02-06,Omicron 2021-22,180130,West,False,False
+2022-02-06,Omicron 2021-22,180132,East,False,False
+2022-02-06,Omicron 2021-22,180139,East,False,False
+2022-02-06,Omicron 2021-22,180141,West,False,False
+2022-02-06,Omicron 2021-22,181328,East,False,False
+2022-02-13,Omicron 2021-22,180001,East,True,False
+2022-02-13,Omicron 2021-22,180005,East,False,False
+2022-02-13,Omicron 2021-22,180013,West,False,False
+2022-02-13,Omicron 2021-22,180016,West,False,False
+2022-02-13,Omicron 2021-22,180017,West,False,False
+2022-02-13,Omicron 2021-22,180018,East,False,False
+2022-02-13,Omicron 2021-22,180020,East,False,False
+2022-02-13,Omicron 2021-22,180025,West,False,False
+2022-02-13,Omicron 2021-22,180027,West,False,False
+2022-02-13,Omicron 2021-22,180029,East,False,False
+2022-02-13,Omicron 2021-22,180035,East,True,False
+2022-02-13,Omicron 2021-22,180040,West,False,False
+2022-02-13,Omicron 2021-22,180044,East,False,False
+2022-02-13,Omicron 2021-22,180045,East,True,False
+2022-02-13,Omicron 2021-22,180048,East,False,False
+2022-02-13,Omicron 2021-22,180049,East,False,False
+2022-02-13,Omicron 2021-22,180050,East,False,False
+2022-02-13,Omicron 2021-22,180056,West,False,False
+2022-02-13,Omicron 2021-22,180064,East,False,False
+2022-02-13,Omicron 2021-22,180067,East,False,False
+2022-02-13,Omicron 2021-22,180069,East,False,False
+2022-02-13,Omicron 2021-22,180078,East,False,False
+2022-02-13,Omicron 2021-22,180080,East,False,False
+2022-02-13,Omicron 2021-22,180092,East,False,False
+2022-02-13,Omicron 2021-22,180101,East,False,False
+2022-02-13,Omicron 2021-22,180102,West,False,False
+2022-02-13,Omicron 2021-22,180103,East,False,False
+2022-02-13,Omicron 2021-22,180104,West,False,False
+2022-02-13,Omicron 2021-22,180124,West,True,False
+2022-02-13,Omicron 2021-22,180127,East,False,False
+2022-02-13,Omicron 2021-22,180132,East,False,False
+2022-02-13,Omicron 2021-22,180141,West,False,False
+2022-02-20,Omicron 2021-22,180001,East,False,False
+2022-02-20,Omicron 2021-22,180005,East,False,False
+2022-02-20,Omicron 2021-22,180013,West,False,False
+2022-02-20,Omicron 2021-22,180017,West,False,False
+2022-02-20,Omicron 2021-22,180020,East,False,False
+2022-02-20,Omicron 2021-22,180027,West,False,False
+2022-02-20,Omicron 2021-22,180029,East,False,False
+2022-02-20,Omicron 2021-22,180035,East,False,False
+2022-02-20,Omicron 2021-22,180040,West,False,False
+2022-02-20,Omicron 2021-22,180045,East,False,False
+2022-02-20,Omicron 2021-22,180048,East,False,False
+2022-02-20,Omicron 2021-22,180050,East,False,False
+2022-02-20,Omicron 2021-22,180056,West,False,False
+2022-02-20,Omicron 2021-22,180064,East,False,False
+2022-02-20,Omicron 2021-22,180067,East,False,False
+2022-02-20,Omicron 2021-22,180078,East,False,False
+2022-02-20,Omicron 2021-22,180092,East,False,False
+2022-02-20,Omicron 2021-22,180101,East,False,False
+2022-02-20,Omicron 2021-22,180102,West,False,False
+2022-02-20,Omicron 2021-22,180103,East,False,False
+2022-02-20,Omicron 2021-22,180127,East,False,False
+2022-02-20,Omicron 2021-22,180132,East,False,False
+2022-02-20,Omicron 2021-22,180141,West,False,False
+2022-02-20,Omicron 2021-22,181328,East,False,False
+2022-02-27,Omicron 2021-22,180001,East,False,False
+2022-02-27,Omicron 2021-22,180005,East,False,False
+2022-02-27,Omicron 2021-22,180013,West,False,False
+2022-02-27,Omicron 2021-22,180016,West,False,False
+2022-02-27,Omicron 2021-22,180017,West,False,False
+2022-02-27,Omicron 2021-22,180020,East,False,False
+2022-02-27,Omicron 2021-22,180027,West,False,False
+2022-02-27,Omicron 2021-22,180029,East,False,False
+2022-02-27,Omicron 2021-22,180035,East,False,False
+2022-02-27,Omicron 2021-22,180040,West,False,False
+2022-02-27,Omicron 2021-22,180045,East,False,False
+2022-02-27,Omicron 2021-22,180049,East,False,False
+2022-02-27,Omicron 2021-22,180050,East,False,False
+2022-02-27,Omicron 2021-22,180056,West,False,False
+2022-02-27,Omicron 2021-22,180064,East,False,False
+2022-02-27,Omicron 2021-22,180067,East,False,False
+2022-02-27,Omicron 2021-22,180078,East,False,False
+2022-02-27,Omicron 2021-22,180080,East,False,False
+2022-02-27,Omicron 2021-22,180092,East,False,False
+2022-02-27,Omicron 2021-22,180101,East,False,False
+2022-02-27,Omicron 2021-22,180102,West,False,False
+2022-02-27,Omicron 2021-22,180103,East,False,False
+2022-02-27,Omicron 2021-22,180124,West,False,False
+2022-02-27,Omicron 2021-22,180127,East,False,False
+2022-02-27,Omicron 2021-22,180128,East,False,False
+2022-02-27,Omicron 2021-22,180130,West,False,False
+2022-02-27,Omicron 2021-22,180132,East,False,False
+2022-02-27,Omicron 2021-22,180141,West,False,False
+2022-03-06,Omicron 2021-22,180001,East,True,False
+2022-03-06,Omicron 2021-22,180005,East,False,False
+2022-03-06,Omicron 2021-22,180013,West,False,False
+2022-03-06,Omicron 2021-22,180017,West,False,False
+2022-03-06,Omicron 2021-22,180020,East,False,False
+2022-03-06,Omicron 2021-22,180027,West,False,False
+2022-03-06,Omicron 2021-22,180029,East,False,False
+2022-03-06,Omicron 2021-22,180035,East,True,False
+2022-03-06,Omicron 2021-22,180040,West,False,False
+2022-03-06,Omicron 2021-22,180045,East,True,False
+2022-03-06,Omicron 2021-22,180049,East,False,False
+2022-03-06,Omicron 2021-22,180056,West,False,False
+2022-03-06,Omicron 2021-22,180064,East,False,False
+2022-03-06,Omicron 2021-22,180078,East,False,False
+2022-03-06,Omicron 2021-22,180080,East,False,False
+2022-03-06,Omicron 2021-22,180092,East,False,False
+2022-03-06,Omicron 2021-22,180102,West,False,False
+2022-03-06,Omicron 2021-22,180103,East,False,False
+2022-03-06,Omicron 2021-22,180124,West,False,False
+2022-03-06,Omicron 2021-22,180127,East,False,False
+2022-03-06,Omicron 2021-22,180128,East,False,False
+2022-03-06,Omicron 2021-22,180130,West,False,False
+2022-03-06,Omicron 2021-22,180132,East,False,False
+2022-03-06,Omicron 2021-22,180141,West,False,False
+2022-03-06,Omicron 2021-22,181328,East,False,False
+2022-03-13,,180001,East,True,False
+2022-03-13,,180005,East,False,False
+2022-03-13,,180013,West,False,False
+2022-03-13,,180020,East,False,False
+2022-03-13,,180027,West,False,False
+2022-03-13,,180029,East,False,False
+2022-03-13,,180035,East,True,False
+2022-03-13,,180040,West,False,False
+2022-03-13,,180045,East,True,False
+2022-03-13,,180056,West,False,False
+2022-03-13,,180067,East,False,False
+2022-03-13,,180078,East,False,False
+2022-03-13,,180080,East,False,False
+2022-03-13,,180087,East,False,False
+2022-03-13,,180092,East,False,False
+2022-03-13,,180102,West,False,False
+2022-03-13,,180103,East,False,False
+2022-03-13,,180127,East,False,False
+2022-03-13,,180130,West,False,False
+2022-03-13,,180132,East,False,False
+2022-03-13,,180141,West,False,False
+2022-03-20,,180001,East,True,False
+2022-03-20,,180005,East,False,False
+2022-03-20,,180013,West,False,False
+2022-03-20,,180019,East,False,False
+2022-03-20,,180020,East,False,False
+2022-03-20,,180027,West,False,False
+2022-03-20,,180029,East,False,False
+2022-03-20,,180035,East,True,False
+2022-03-20,,180040,West,False,False
+2022-03-20,,180045,East,True,False
+2022-03-20,,180051,West,True,False
+2022-03-20,,180056,West,False,False
+2022-03-20,,180067,East,False,False
+2022-03-20,,180080,East,False,False
+2022-03-20,,180092,East,False,False
+2022-03-20,,180093,West,False,False
+2022-03-20,,180101,East,False,False
+2022-03-20,,180102,West,False,False
+2022-03-20,,180103,East,False,False
+2022-03-20,,180127,East,False,False
+2022-03-20,,180132,East,False,False
+2022-03-20,,180141,West,False,False
+2022-03-27,,180001,East,False,False
+2022-03-27,,180002,East,False,False
+2022-03-27,,180005,East,False,False
+2022-03-27,,180013,West,False,False
+2022-03-27,,180019,East,False,False
+2022-03-27,,180020,East,False,False
+2022-03-27,,180027,West,False,False
+2022-03-27,,180035,East,False,False
+2022-03-27,,180040,West,False,False
+2022-03-27,,180045,East,False,False
+2022-03-27,,180050,East,False,False
+2022-03-27,,180056,West,False,False
+2022-03-27,,180067,East,False,False
+2022-03-27,,180080,East,False,False
+2022-03-27,,180092,East,False,False
+2022-03-27,,180093,West,False,False
+2022-03-27,,180102,West,False,False
+2022-03-27,,180103,East,False,False
+2022-03-27,,180124,West,False,False
+2022-03-27,,180127,East,False,False
+2022-03-27,,180141,West,False,False
+2022-04-03,,180001,East,True,False
+2022-04-03,,180005,East,False,False
+2022-04-03,,180013,West,False,False
+2022-04-03,,180020,East,False,False
+2022-04-03,,180027,West,False,False
+2022-04-03,,180029,East,False,False
+2022-04-03,,180035,East,False,False
+2022-04-03,,180040,West,False,False
+2022-04-03,,180045,East,False,False
+2022-04-03,,180056,West,False,False
+2022-04-03,,180067,East,False,False
+2022-04-03,,180069,East,False,False
+2022-04-03,,180080,East,False,False
+2022-04-03,,180087,East,False,False
+2022-04-03,,180092,East,False,False
+2022-04-03,,180093,West,False,False
+2022-04-03,,180102,West,False,False
+2022-04-03,,180103,East,False,False
+2022-04-03,,180124,West,False,False
+2022-04-03,,180127,East,False,False
+2022-04-03,,180130,West,False,False
+2022-04-03,,180141,West,False,False
+2022-04-10,,180001,East,False,False
+2022-04-10,,180005,East,False,False
+2022-04-10,,180013,West,False,False
+2022-04-10,,180020,East,False,False
+2022-04-10,,180027,West,False,False
+2022-04-10,,180029,East,False,False
+2022-04-10,,180035,East,False,False
+2022-04-10,,180040,West,False,False
+2022-04-10,,180045,East,False,False
+2022-04-10,,180067,East,False,False
+2022-04-10,,180080,East,False,False
+2022-04-10,,180092,East,False,False
+2022-04-10,,180093,West,False,False
+2022-04-10,,180102,West,False,False
+2022-04-10,,180103,East,False,False
+2022-04-10,,180127,East,False,False
+2022-04-10,,180141,West,False,False
+2022-04-17,,180001,East,True,False
+2022-04-17,,180005,East,False,False
+2022-04-17,,180013,West,False,False
+2022-04-17,,180020,East,False,False
+2022-04-17,,180029,East,False,False
+2022-04-17,,180035,East,True,False
+2022-04-17,,180040,West,False,False
+2022-04-17,,180045,East,True,False
+2022-04-17,,180049,East,False,False
+2022-04-17,,180050,East,False,False
+2022-04-17,,180067,East,False,False
+2022-04-17,,180080,East,False,False
+2022-04-17,,180092,East,False,False
+2022-04-17,,180101,East,False,False
+2022-04-17,,180103,East,False,False
+2022-04-17,,180127,East,False,False
+2022-04-17,,180130,West,False,False
+2022-04-17,,180139,East,False,False
+2022-04-17,,180141,West,False,False
+2022-04-24,,180001,East,True,False
+2022-04-24,,180005,East,False,False
+2022-04-24,,180013,West,False,False
+2022-04-24,,180020,East,False,False
+2022-04-24,,180027,West,False,False
+2022-04-24,,180029,East,False,False
+2022-04-24,,180035,East,True,False
+2022-04-24,,180040,West,False,False
+2022-04-24,,180045,East,True,False
+2022-04-24,,180050,East,False,False
+2022-04-24,,180067,East,False,False
+2022-04-24,,180069,East,False,False
+2022-04-24,,180078,East,False,False
+2022-04-24,,180087,East,False,False
+2022-04-24,,180092,East,False,False
+2022-04-24,,180093,West,False,False
+2022-04-24,,180102,West,False,False
+2022-04-24,,180103,East,False,False
+2022-04-24,,180124,West,False,False
+2022-04-24,,180127,East,False,False
+2022-04-24,,180128,East,False,False
+2022-04-24,,180132,East,False,False
+2022-04-24,,180141,West,False,False
+2022-05-01,,180005,East,False,False
+2022-05-01,,180013,West,False,False
+2022-05-01,,180027,West,False,False
+2022-05-01,,180029,East,False,False
+2022-05-01,,180035,East,False,False
+2022-05-01,,180040,West,False,False
+2022-05-01,,180045,East,False,False
+2022-05-01,,180049,East,False,False
+2022-05-01,,180067,East,False,False
+2022-05-01,,180069,East,False,False
+2022-05-01,,180087,East,False,True
+2022-05-01,,180092,East,False,False
+2022-05-01,,180101,East,False,False
+2022-05-01,,180103,East,False,False
+2022-05-01,,180127,East,False,False
+2022-05-01,,180128,East,False,False
+2022-05-01,,180141,West,False,False
+2022-05-08,,180005,East,False,False
+2022-05-08,,180013,West,False,False
+2022-05-08,,180029,East,False,False
+2022-05-08,,180035,East,False,False
+2022-05-08,,180040,West,False,False
+2022-05-08,,180045,East,False,False
+2022-05-08,,180049,East,False,False
+2022-05-08,,180067,East,False,False
+2022-05-08,,180080,East,False,False
+2022-05-08,,180092,East,False,False
+2022-05-08,,180103,East,False,False
+2022-05-08,,180127,East,False,False
+2022-05-08,,180132,East,False,False
+2022-05-08,,180141,West,False,False
+2022-05-15,,180001,East,False,False
+2022-05-15,,180005,East,False,False
+2022-05-15,,180013,West,False,False
+2022-05-15,,180029,East,False,False
+2022-05-15,,180035,East,False,False
+2022-05-15,,180040,West,False,False
+2022-05-15,,180045,East,False,False
+2022-05-15,,180049,East,False,False
+2022-05-15,,180067,East,False,False
+2022-05-15,,180080,East,False,False
+2022-05-15,,180092,East,False,False
+2022-05-15,,180103,East,False,False
+2022-05-15,,180130,West,False,False
+2022-05-15,,180132,East,False,False
+2022-05-15,,180141,West,False,False
+2022-05-22,,180001,East,True,False
+2022-05-22,,180005,East,False,False
+2022-05-22,,180013,West,False,False
+2022-05-22,,180018,East,False,False
+2022-05-22,,180029,East,False,False
+2022-05-22,,180035,East,True,False
+2022-05-22,,180040,West,False,False
+2022-05-22,,180045,East,True,False
+2022-05-22,,180049,East,False,False
+2022-05-22,,180067,East,False,False
+2022-05-22,,180080,East,False,False
+2022-05-22,,180092,East,False,False
+2022-05-22,,180093,West,False,False
+2022-05-22,,180103,East,False,False
+2022-05-22,,180132,East,False,False
+2022-05-22,,180141,West,False,False
+2022-05-29,,180001,East,False,False
+2022-05-29,,180005,East,False,False
+2022-05-29,,180013,West,False,False
+2022-05-29,,180035,East,False,False
+2022-05-29,,180040,West,False,False
+2022-05-29,,180045,East,False,False
+2022-05-29,,180049,East,False,False
+2022-05-29,,180067,East,False,False
+2022-05-29,,180092,East,False,False
+2022-05-29,,180101,East,False,False
+2022-05-29,,180103,East,False,False
+2022-05-29,,180127,East,False,False
+2022-05-29,,180132,East,False,False
+2022-06-05,,180001,East,False,False
+2022-06-05,,180005,East,False,False
+2022-06-05,,180013,West,False,False
+2022-06-05,,180029,East,False,False
+2022-06-05,,180035,East,False,False
+2022-06-05,,180040,West,False,False
+2022-06-05,,180045,East,False,False
+2022-06-05,,180067,East,False,False
+2022-06-05,,180092,East,False,False
+2022-06-05,,180093,West,False,False
+2022-06-05,,180124,West,False,False
+2022-06-05,,180127,East,False,False
+2022-06-05,,180130,West,False,False
+2022-06-05,,180132,East,False,False
+2022-06-05,,180141,West,False,False
+2022-06-12,,180001,East,False,False
+2022-06-12,,180002,East,False,False
+2022-06-12,,180005,East,False,False
+2022-06-12,,180013,West,False,False
+2022-06-12,,180020,East,False,False
+2022-06-12,,180029,East,False,False
+2022-06-12,,180035,East,False,False
+2022-06-12,,180040,West,False,False
+2022-06-12,,180045,East,False,False
+2022-06-12,,180078,East,False,False
+2022-06-12,,180080,East,False,False
+2022-06-12,,180092,East,False,False
+2022-06-12,,180093,West,False,False
+2022-06-12,,180103,East,False,False
+2022-06-12,,180130,West,False,False
+2022-06-12,,180141,West,False,False
+2022-06-19,,180001,East,False,False
+2022-06-19,,180005,East,False,False
+2022-06-19,,180013,West,False,False
+2022-06-19,,180029,East,False,False
+2022-06-19,,180035,East,False,False
+2022-06-19,,180040,West,False,False
+2022-06-19,,180045,East,False,False
+2022-06-19,,180067,East,False,False
+2022-06-19,,180078,East,False,False
+2022-06-19,,180092,East,False,False
+2022-06-19,,180093,West,False,False
+2022-06-19,,180130,West,False,False
+2022-06-19,,180132,East,False,False
+2022-06-19,,180141,West,False,False
+2022-06-26,,180001,East,False,False
+2022-06-26,,180002,East,False,False
+2022-06-26,,180005,East,False,False
+2022-06-26,,180013,West,False,False
+2022-06-26,,180029,East,False,False
+2022-06-26,,180035,East,False,False
+2022-06-26,,180040,West,False,False
+2022-06-26,,180045,East,False,False
+2022-06-26,,180064,East,False,False
+2022-06-26,,180067,East,False,False
+2022-06-26,,180092,East,False,False
+2022-06-26,,180093,West,False,False
+2022-06-26,,180103,East,False,False
+2022-06-26,,180132,East,False,False
+2022-06-26,,180141,West,False,False
+2022-07-03,,180001,East,False,False
+2022-07-03,,180005,East,False,False
+2022-07-03,,180013,West,False,False
+2022-07-03,,180029,East,False,False
+2022-07-03,,180035,East,False,False
+2022-07-03,,180040,West,False,False
+2022-07-03,,180045,East,False,False
+2022-07-03,,180067,East,False,False
+2022-07-03,,180092,East,False,False
+2022-07-03,,180093,West,False,False
+2022-07-03,,180103,East,False,False
+2022-07-03,,180130,West,False,False
+2022-07-03,,180132,East,False,False
+2022-07-03,,180141,West,False,False
+2022-07-10,,180001,East,False,False
+2022-07-10,,180005,East,False,False
+2022-07-10,,180013,West,False,False
+2022-07-10,,180029,East,False,False
+2022-07-10,,180035,East,False,False
+2022-07-10,,180040,West,False,False
+2022-07-10,,180045,East,False,False
+2022-07-10,,180067,East,False,False
+2022-07-10,,180092,East,False,False
+2022-07-10,,180093,West,False,False
+2022-07-10,,180103,East,False,False
+2022-07-10,,180124,West,False,False
+2022-07-10,,180127,East,False,False
+2022-07-10,,180130,West,False,False
+2022-07-10,,180132,East,False,False
+2022-07-10,,180141,West,False,False
+2022-07-17,,180001,East,False,False
+2022-07-17,,180005,East,False,False
+2022-07-17,,180013,West,False,False
+2022-07-17,,180029,East,False,False
+2022-07-17,,180040,West,False,False
+2022-07-17,,180044,East,False,False
+2022-07-17,,180045,East,False,False
+2022-07-17,,180049,East,False,False
+2022-07-17,,180064,East,False,False
+2022-07-17,,180067,East,False,False
+2022-07-17,,180080,East,False,False
+2022-07-17,,180092,East,False,False
+2022-07-17,,180093,West,False,False
+2022-07-17,,180103,East,False,False
+2022-07-17,,180132,East,False,False
+2022-07-17,,180141,West,False,False
+2022-07-24,,180001,East,False,False
+2022-07-24,,180005,East,False,False
+2022-07-24,,180013,West,False,False
+2022-07-24,,180029,East,False,False
+2022-07-24,,180035,East,False,False
+2022-07-24,,180040,West,False,False
+2022-07-24,,180045,East,False,False
+2022-07-24,,180049,East,False,False
+2022-07-24,,180067,East,False,False
+2022-07-24,,180092,East,False,False
+2022-07-24,,180093,West,False,False
+2022-07-24,,180103,East,False,False
+2022-07-24,,180127,East,False,False
+2022-07-24,,180132,East,False,False
+2022-07-24,,180141,West,False,False
+2022-07-31,,180001,East,False,False
+2022-07-31,,180002,East,False,False
+2022-07-31,,180005,East,False,False
+2022-07-31,,180013,West,False,False
+2022-07-31,,180029,East,False,False
+2022-07-31,,180035,East,False,False
+2022-07-31,,180040,West,False,False
+2022-07-31,,180044,East,False,False
+2022-07-31,,180045,East,False,False
+2022-07-31,,180067,East,False,False
+2022-07-31,,180092,East,False,False
+2022-07-31,,180093,West,False,False
+2022-07-31,,180103,East,False,False
+2022-07-31,,180132,East,False,False
+2022-07-31,,180141,West,False,False
+2022-08-07,,180001,East,True,False
+2022-08-07,,180005,East,False,False
+2022-08-07,,180013,West,False,False
+2022-08-07,,180029,East,False,False
+2022-08-07,,180040,West,False,False
+2022-08-07,,180045,East,True,False
+2022-08-07,,180093,West,False,False
+2022-08-07,,180132,East,False,False
+2022-08-07,,180141,West,False,False
+2022-08-14,,180001,East,False,False
+2022-08-14,,180005,East,False,False
+2022-08-14,,180013,West,False,False
+2022-08-14,,180029,East,False,False
+2022-08-14,,180035,East,False,False
+2022-08-14,,180040,West,False,False
+2022-08-14,,180044,East,False,False
+2022-08-14,,180045,East,False,False
+2022-08-14,,180067,East,False,False
+2022-08-14,,180092,East,False,False
+2022-08-14,,180093,West,False,False
+2022-08-14,,180103,East,False,False
+2022-08-14,,180130,West,False,False
+2022-08-14,,180132,East,False,False
+2022-08-14,,180141,West,False,False
+2022-08-21,,180001,East,False,False
+2022-08-21,,180005,East,False,False
+2022-08-21,,180013,West,False,False
+2022-08-21,,180029,East,False,False
+2022-08-21,,180035,East,False,False
+2022-08-21,,180040,West,False,False
+2022-08-21,,180044,East,False,False
+2022-08-21,,180045,East,False,False
+2022-08-21,,180092,East,False,False
+2022-08-21,,180093,West,False,False
+2022-08-21,,180103,East,False,False
+2022-08-21,,180127,East,False,False
+2022-08-21,,180132,East,False,False
+2022-08-21,,180141,West,False,False
+2022-08-28,,180001,East,False,False
+2022-08-28,,180005,East,False,False
+2022-08-28,,180013,West,False,False
+2022-08-28,,180020,East,False,False
+2022-08-28,,180029,East,False,False
+2022-08-28,,180035,East,False,False
+2022-08-28,,180040,West,False,False
+2022-08-28,,180044,East,True,False
+2022-08-28,,180067,East,False,False
+2022-08-28,,180080,East,False,False
+2022-08-28,,180092,East,False,False
+2022-08-28,,180093,West,False,False
+2022-08-28,,180103,East,False,False
+2022-08-28,,180127,East,False,False
+2022-08-28,,180130,West,False,False
+2022-08-28,,180132,East,False,False
+2022-08-28,,180141,West,False,False
+2022-09-04,,180001,East,False,False
+2022-09-04,,180005,East,False,False
+2022-09-04,,180012,West,False,False
+2022-09-04,,180013,West,False,False
+2022-09-04,,180020,East,False,False
+2022-09-04,,180029,East,False,False
+2022-09-04,,180035,East,False,False
+2022-09-04,,180040,West,False,False
+2022-09-04,,180044,East,False,False
+2022-09-04,,180067,East,False,False
+2022-09-04,,180080,East,False,False
+2022-09-04,,180092,East,False,False
+2022-09-04,,180093,West,False,False
+2022-09-04,,180103,East,False,False
+2022-09-04,,180115,East,False,False
+2022-09-04,,180132,East,False,False
+2022-09-04,,180141,West,False,False
+2022-09-11,,180001,East,False,False
+2022-09-11,,180005,East,False,False
+2022-09-11,,180013,West,False,False
+2022-09-11,,180029,East,False,False
+2022-09-11,,180035,East,False,False
+2022-09-11,,180040,West,False,False
+2022-09-11,,180045,East,False,False
+2022-09-11,,180067,East,False,False
+2022-09-11,,180080,East,False,False
+2022-09-11,,180092,East,False,False
+2022-09-11,,180093,West,False,False
+2022-09-11,,180103,East,False,False
+2022-09-11,,180104,West,False,False
+2022-09-11,,180130,West,False,False
+2022-09-11,,180132,East,False,False
+2022-09-11,,180141,West,False,False
+2022-09-18,,180001,East,False,False
+2022-09-18,,180005,East,False,False
+2022-09-18,,180013,West,False,False
+2022-09-18,,180029,East,False,False
+2022-09-18,,180035,East,False,False
+2022-09-18,,180040,West,False,False
+2022-09-18,,180045,East,False,False
+2022-09-18,,180064,East,False,False
+2022-09-18,,180067,East,False,False
+2022-09-18,,180080,East,False,False
+2022-09-18,,180092,East,False,False
+2022-09-18,,180093,West,False,False
+2022-09-18,,180103,East,False,False
+2022-09-18,,180132,East,False,False
+2022-09-18,,180141,West,False,False
+2022-09-25,,180001,East,True,False
+2022-09-25,,180005,East,False,False
+2022-09-25,,180013,West,False,False
+2022-09-25,,180017,West,False,False
+2022-09-25,,180029,East,False,False
+2022-09-25,,180035,East,False,False
+2022-09-25,,180040,West,False,False
+2022-09-25,,180045,East,False,False
+2022-09-25,,180067,East,False,False
+2022-09-25,,180092,East,False,False
+2022-09-25,,180093,West,False,False
+2022-09-25,,180132,East,False,False
+2022-09-25,,180141,West,False,False
+2022-10-02,,180001,East,True,False
+2022-10-02,,180005,East,False,False
+2022-10-02,,180013,West,False,False
+2022-10-02,,180029,East,False,False
+2022-10-02,,180040,West,False,False
+2022-10-02,,180045,East,True,False
+2022-10-02,,180067,East,False,False
+2022-10-02,,180092,East,False,False
+2022-10-02,,180093,West,False,False
+2022-10-02,,180132,East,False,False
+2022-10-02,,180141,West,False,False
+2022-10-09,,180001,East,True,False
+2022-10-09,,180005,East,False,False
+2022-10-09,,180013,West,False,False
+2022-10-09,,180029,East,False,False
+2022-10-09,,180035,East,False,False
+2022-10-09,,180040,West,False,False
+2022-10-09,,180044,East,False,False
+2022-10-09,,180045,East,False,False
+2022-10-09,,180092,East,False,False
+2022-10-09,,180093,West,False,False
+2022-10-09,,180103,East,False,False
+2022-10-09,,180104,West,False,False
+2022-10-09,,180132,East,False,False
+2022-10-09,,180141,West,False,False
+2022-10-16,,180001,East,True,False
+2022-10-16,,180005,East,False,False
+2022-10-16,,180013,West,False,False
+2022-10-16,,180029,East,False,False
+2022-10-16,,180035,East,True,False
+2022-10-16,,180038,West,False,False
+2022-10-16,,180040,West,False,False
+2022-10-16,,180045,East,True,False
+2022-10-16,,180051,West,False,False
+2022-10-16,,180092,East,False,False
+2022-10-16,,180093,West,False,False
+2022-10-16,,180103,East,False,False
+2022-10-16,,180132,East,False,False
+2022-10-16,,180141,West,False,False
+2022-10-23,,180001,East,False,False
+2022-10-23,,180002,East,False,False
+2022-10-23,,180005,East,False,False
+2022-10-23,,180013,West,False,False
+2022-10-23,,180029,East,False,False
+2022-10-23,,180035,East,False,False
+2022-10-23,,180040,West,False,False
+2022-10-23,,180045,East,False,False
+2022-10-23,,180049,East,False,False
+2022-10-23,,180092,East,False,False
+2022-10-23,,180093,West,False,False
+2022-10-23,,180132,East,False,False
+2022-10-23,,180141,West,False,False
+2022-10-30,,180005,East,False,False
+2022-10-30,,180013,West,False,False
+2022-10-30,,180029,East,False,False
+2022-10-30,,180035,East,True,False
+2022-10-30,,180040,West,False,False
+2022-10-30,,180045,East,True,False
+2022-10-30,,180092,East,False,False
+2022-10-30,,180093,West,False,False
+2022-10-30,,180103,East,False,False
+2022-10-30,,180124,West,False,False
+2022-10-30,,180130,West,False,False
+2022-10-30,,180132,East,False,False
+2022-10-30,,180141,West,False,False
+2022-11-06,,180001,East,True,False
+2022-11-06,,180005,East,False,False
+2022-11-06,,180013,West,False,False
+2022-11-06,,180018,East,False,False
+2022-11-06,,180029,East,False,False
+2022-11-06,,180035,East,True,False
+2022-11-06,,180040,West,False,True
+2022-11-06,,180045,East,True,False
+2022-11-06,,180049,East,False,False
+2022-11-06,,180050,East,False,False
+2022-11-06,,180067,East,False,False
+2022-11-06,,180092,East,False,False
+2022-11-06,,180093,West,False,False
+2022-11-06,,180103,East,False,False
+2022-11-06,,180104,West,False,False
+2022-11-06,,180124,West,False,False
+2022-11-06,,180130,West,False,True
+2022-11-06,,180132,East,False,False
+2022-11-06,,180141,West,False,True
+2022-11-13,,180001,East,False,False
+2022-11-13,,180005,East,False,False
+2022-11-13,,180012,West,False,False
+2022-11-13,,180013,West,False,False
+2022-11-13,,180029,East,False,False
+2022-11-13,,180035,East,False,False
+2022-11-13,,180045,East,False,False
+2022-11-13,,180064,East,False,False
+2022-11-13,,180067,East,False,False
+2022-11-13,,180080,East,False,False
+2022-11-13,,180092,East,False,False
+2022-11-13,,180093,West,False,False
+2022-11-13,,180103,East,False,False
+2022-11-13,,180130,West,False,True
+2022-11-13,,180132,East,False,False
+2022-11-20,,180001,East,False,False
+2022-11-20,,180005,East,False,False
+2022-11-20,,180013,West,False,False
+2022-11-20,,180029,East,False,False
+2022-11-20,,180035,East,False,False
+2022-11-20,,180038,West,False,False
+2022-11-20,,180045,East,False,False
+2022-11-20,,180049,East,False,False
+2022-11-20,,180080,East,False,False
+2022-11-20,,180092,East,False,False
+2022-11-20,,180093,West,False,False
+2022-11-20,,180103,East,False,False
+2022-11-20,,180130,West,False,False
+2022-11-20,,180132,East,False,False
+2022-11-27,,180001,East,True,False
+2022-11-27,,180005,East,False,False
+2022-11-27,,180011,East,False,False
+2022-11-27,,180012,West,False,False
+2022-11-27,,180013,West,False,False
+2022-11-27,,180017,West,False,False
+2022-11-27,,180020,East,False,False
+2022-11-27,,180029,East,False,False
+2022-11-27,,180035,East,True,False
+2022-11-27,,180038,West,False,False
+2022-11-27,,180045,East,False,True
+2022-11-27,,180049,East,False,False
+2022-11-27,,180050,East,False,False
+2022-11-27,,180051,West,False,False
+2022-11-27,,180067,East,False,False
+2022-11-27,,180080,East,False,False
+2022-11-27,,180088,West,False,False
+2022-11-27,,180092,East,False,False
+2022-11-27,,180093,West,False,False
+2022-11-27,,180103,East,False,False
+2022-11-27,,180130,West,False,False
+2022-11-27,,180132,East,False,False
+2022-12-04,,180001,East,True,False
+2022-12-04,,180005,East,False,False
+2022-12-04,,180013,West,False,False
+2022-12-04,,180017,West,False,False
+2022-12-04,,180020,East,False,False
+2022-12-04,,180029,East,False,False
+2022-12-04,,180035,East,True,False
+2022-12-04,,180045,East,True,False
+2022-12-04,,180049,East,False,False
+2022-12-04,,180050,East,False,False
+2022-12-04,,180051,West,False,False
+2022-12-04,,180067,East,False,False
+2022-12-04,,180080,East,False,False
+2022-12-04,,180088,West,False,True
+2022-12-04,,180092,East,False,False
+2022-12-04,,180093,West,False,False
+2022-12-04,,180103,East,False,False
+2022-12-04,,180104,West,False,False
+2022-12-04,,180127,East,False,False
+2022-12-04,,180130,West,False,True
+2022-12-04,,180132,East,False,False
+2022-12-11,,180001,East,False,False
+2022-12-11,,180005,East,False,False
+2022-12-11,,180012,West,False,False
+2022-12-11,,180013,West,False,False
+2022-12-11,,180029,East,False,False
+2022-12-11,,180035,East,False,False
+2022-12-11,,180045,East,False,False
+2022-12-11,,180049,East,False,False
+2022-12-11,,180050,East,False,False
+2022-12-11,,180051,West,False,False
+2022-12-11,,180067,East,False,False
+2022-12-11,,180069,East,False,False
+2022-12-11,,180080,East,False,False
+2022-12-11,,180092,East,False,False
+2022-12-11,,180093,West,False,False
+2022-12-11,,180103,East,False,False
+2022-12-11,,180116,West,False,False
+2022-12-11,,180127,East,False,False
+2022-12-11,,180130,West,False,False
+2022-12-11,,180132,East,False,False
+2022-12-18,,180001,East,True,False
+2022-12-18,,180005,East,False,False
+2022-12-18,,180013,West,False,False
+2022-12-18,,180018,East,False,False
+2022-12-18,,180029,East,False,False
+2022-12-18,,180035,East,True,False
+2022-12-18,,180040,West,False,False
+2022-12-18,,180045,East,True,False
+2022-12-18,,180050,East,False,False
+2022-12-18,,180093,West,False,False
+2022-12-18,,180103,East,False,False
+2022-12-18,,180127,East,False,False
+2022-12-18,,180132,East,False,False
+2022-12-18,,180141,West,False,False
+2022-12-25,,180001,East,True,False
+2022-12-25,,180005,East,False,False
+2022-12-25,,180012,West,False,False
+2022-12-25,,180013,West,False,False
+2022-12-25,,180029,East,False,False
+2022-12-25,,180035,East,True,False
+2022-12-25,,180044,East,False,False
+2022-12-25,,180045,East,True,False
+2022-12-25,,180049,East,False,False
+2022-12-25,,180050,East,False,False
+2022-12-25,,180080,East,False,False
+2022-12-25,,180092,East,False,False
+2022-12-25,,180093,West,False,False
+2022-12-25,,180103,East,False,False
+2022-12-25,,180127,East,False,False
+2022-12-25,,180130,West,False,False
+2022-12-25,,180132,East,False,False
+2022-12-25,,180141,West,False,False
+2023-01-01,,180001,East,True,False
+2023-01-01,,180004,West,False,False
+2023-01-01,,180005,East,False,False
+2023-01-01,,180010,East,False,False
+2023-01-01,,180013,West,False,False
+2023-01-01,,180018,East,False,False
+2023-01-01,,180020,East,False,False
+2023-01-01,,180029,East,False,False
+2023-01-01,,180035,East,True,False
+2023-01-01,,180038,West,False,False
+2023-01-01,,180040,West,False,True
+2023-01-01,,180045,East,True,False
+2023-01-01,,180080,East,False,False
+2023-01-01,,180092,East,False,False
+2023-01-01,,180093,West,False,False
+2023-01-01,,180103,East,False,False
+2023-01-01,,180127,East,False,False
+2023-01-01,,180130,West,False,True
+2023-01-01,,180132,East,False,False
+2023-01-01,,180141,West,False,True
+2023-01-08,,180002,East,False,False
+2023-01-08,,180005,East,False,False
+2023-01-08,,180013,West,False,False
+2023-01-08,,180020,East,False,False
+2023-01-08,,180029,East,False,False
+2023-01-08,,180035,East,False,False
+2023-01-08,,180040,West,False,False
+2023-01-08,,180045,East,False,False
+2023-01-08,,180067,East,False,False
+2023-01-08,,180078,East,False,False
+2023-01-08,,180080,East,False,False
+2023-01-08,,180092,East,False,False
+2023-01-08,,180093,West,False,False
+2023-01-08,,180103,East,False,False
+2023-01-08,,180132,East,False,False
+2023-01-08,,180141,West,False,False
+2023-01-15,,180001,East,False,False
+2023-01-15,,180005,East,False,False
+2023-01-15,,180010,East,False,False
+2023-01-15,,180013,West,False,False
+2023-01-15,,180029,East,False,False
+2023-01-15,,180035,East,False,False
+2023-01-15,,180045,East,False,False
+2023-01-15,,180049,East,False,False
+2023-01-15,,180067,East,False,False
+2023-01-15,,180080,East,False,False
+2023-01-15,,180092,East,False,False
+2023-01-15,,180093,West,False,False
+2023-01-15,,180103,East,False,False
+2023-01-15,,180132,East,False,False
+2023-01-15,,180141,West,False,False
+2023-01-22,,180001,East,True,False
+2023-01-22,,180005,East,False,False
+2023-01-22,,180013,West,False,False
+2023-01-22,,180020,East,False,False
+2023-01-22,,180029,East,False,False
+2023-01-22,,180035,East,False,False
+2023-01-22,,180045,East,False,False
+2023-01-22,,180049,East,False,False
+2023-01-22,,180067,East,False,False
+2023-01-22,,180080,East,False,False
+2023-01-22,,180092,East,False,False
+2023-01-22,,180093,West,False,False
+2023-01-22,,180103,East,False,False
+2023-01-22,,180132,East,False,False
+2023-01-22,,180141,West,False,False
+2023-01-29,,180001,East,True,False
+2023-01-29,,180005,East,False,False
+2023-01-29,,180010,East,False,False
+2023-01-29,,180013,West,False,False
+2023-01-29,,180029,East,False,False
+2023-01-29,,180035,East,False,False
+2023-01-29,,180045,East,False,False
+2023-01-29,,180067,East,False,False
+2023-01-29,,180080,East,False,False
+2023-01-29,,180092,East,False,False
+2023-01-29,,180093,West,False,False
+2023-01-29,,180103,East,False,False
+2023-01-29,,180141,West,False,False
+2023-02-05,,180001,East,True,False
+2023-02-05,,180004,West,False,False
+2023-02-05,,180005,East,False,False
+2023-02-05,,180013,West,False,False
+2023-02-05,,180020,East,False,False
+2023-02-05,,180029,East,False,False
+2023-02-05,,180035,East,False,False
+2023-02-05,,180045,East,False,False
+2023-02-05,,180049,East,False,False
+2023-02-05,,180050,East,False,False
+2023-02-05,,180067,East,False,False
+2023-02-05,,180080,East,False,False
+2023-02-05,,180092,East,False,False
+2023-02-05,,180093,West,False,False
+2023-02-05,,180103,East,False,False
+2023-02-05,,180127,East,False,False
+2023-02-05,,180141,West,False,False
+2023-02-12,,180001,East,False,False
+2023-02-12,,180004,West,False,False
+2023-02-12,,180005,East,False,False
+2023-02-12,,180010,East,False,False
+2023-02-12,,180013,West,False,False
+2023-02-12,,180020,East,False,False
+2023-02-12,,180029,East,False,False
+2023-02-12,,180035,East,False,False
+2023-02-12,,180044,East,True,False
+2023-02-12,,180045,East,False,False
+2023-02-12,,180048,East,False,False
+2023-02-12,,180049,East,False,False
+2023-02-12,,180067,East,False,False
+2023-02-12,,180080,East,False,False
+2023-02-12,,180092,East,False,False
+2023-02-12,,180093,West,False,False
+2023-02-12,,180103,East,False,False
+2023-02-12,,180132,East,False,False
+2023-02-12,,180141,West,False,False
+2023-02-19,,180001,East,False,False
+2023-02-19,,180004,West,False,False
+2023-02-19,,180005,East,False,False
+2023-02-19,,180010,East,False,False
+2023-02-19,,180013,West,False,False
+2023-02-19,,180029,East,False,False
+2023-02-19,,180035,East,False,False
+2023-02-19,,180043,East,False,False
+2023-02-19,,180045,East,False,False
+2023-02-19,,180080,East,False,False
+2023-02-19,,180092,East,False,False
+2023-02-19,,180093,West,False,False
+2023-02-19,,180103,East,False,False
+2023-02-19,,180132,East,False,False
+2023-02-19,,180141,West,False,False
+2023-02-26,,180001,East,False,False
+2023-02-26,,180005,East,False,False
+2023-02-26,,180013,West,False,False
+2023-02-26,,180029,East,False,False
+2023-02-26,,180035,East,False,False
+2023-02-26,,180045,East,False,False
+2023-02-26,,180067,East,False,False
+2023-02-26,,180080,East,False,False
+2023-02-26,,180092,East,False,False
+2023-02-26,,180093,West,False,False
+2023-02-26,,180103,East,False,False
+2023-02-26,,180132,East,False,False
+2023-02-26,,180141,West,False,False
+2023-03-05,,180001,East,False,False
+2023-03-05,,180005,East,False,False
+2023-03-05,,180013,West,False,False
+2023-03-05,,180029,East,False,False
+2023-03-05,,180035,East,False,False
+2023-03-05,,180045,East,False,False
+2023-03-05,,180064,East,False,False
+2023-03-05,,180080,East,False,False
+2023-03-05,,180093,West,False,False
+2023-03-05,,180103,East,False,False
+2023-03-05,,180141,West,False,False
+2023-03-12,,180001,East,True,False
+2023-03-12,,180013,West,False,False
+2023-03-12,,180029,East,False,False
+2023-03-12,,180035,East,False,False
+2023-03-12,,180045,East,False,False
+2023-03-12,,180080,East,False,False
+2023-03-12,,180092,East,False,False
+2023-03-12,,180093,West,False,False
+2023-03-12,,180141,West,False,False
+2023-03-19,,180001,East,False,False
+2023-03-19,,180005,East,False,False
+2023-03-19,,180013,West,False,False
+2023-03-19,,180029,East,False,False
+2023-03-19,,180035,East,False,False
+2023-03-19,,180045,East,False,False
+2023-03-19,,180049,East,False,False
+2023-03-19,,180067,East,False,False
+2023-03-19,,180069,East,False,False
+2023-03-19,,180092,East,False,False
+2023-03-19,,180093,West,False,False
+2023-03-19,,180103,East,False,False
+2023-03-19,,180141,West,False,False
+2023-03-26,,180001,East,True,False
+2023-03-26,,180005,East,False,False
+2023-03-26,,180010,East,False,False
+2023-03-26,,180013,West,False,False
+2023-03-26,,180029,East,False,False
+2023-03-26,,180035,East,True,False
+2023-03-26,,180045,East,True,False
+2023-03-26,,180049,East,False,False
+2023-03-26,,180067,East,False,False
+2023-03-26,,180093,West,False,False
+2023-03-26,,180103,East,False,False
+2023-03-26,,180132,East,False,False
+2023-03-26,,180141,West,False,False
+2023-04-02,,180001,East,True,False
+2023-04-02,,180010,East,False,False
+2023-04-02,,180013,West,False,False
+2023-04-02,,180029,East,False,False
+2023-04-02,,180035,East,False,False
+2023-04-02,,180045,East,False,False
+2023-04-02,,180049,East,False,False
+2023-04-02,,180067,East,False,False
+2023-04-02,,180092,East,False,False
+2023-04-02,,180093,West,False,False
+2023-04-02,,180103,East,False,False
+2023-04-02,,180141,West,False,False
+2023-04-09,,180001,East,False,False
+2023-04-09,,180005,East,False,False
+2023-04-09,,180013,West,False,False
+2023-04-09,,180029,East,False,False
+2023-04-09,,180035,East,False,False
+2023-04-09,,180045,East,False,False
+2023-04-09,,180049,East,False,False
+2023-04-09,,180067,East,False,False
+2023-04-09,,180069,East,False,False
+2023-04-09,,180092,East,False,False
+2023-04-09,,180093,West,False,False
+2023-04-09,,180103,East,False,False
+2023-04-09,,180132,East,False,False
+2023-04-16,,180001,East,False,False
+2023-04-16,,180010,East,False,False
+2023-04-16,,180013,West,False,False
+2023-04-16,,180029,East,False,False
+2023-04-16,,180035,East,False,False
+2023-04-16,,180045,East,False,False
+2023-04-16,,180049,East,False,False
+2023-04-16,,180067,East,False,False
+2023-04-16,,180092,East,False,False
+2023-04-16,,180093,West,False,False
+2023-04-16,,180103,East,False,False
+2023-04-16,,180130,West,False,False
+2023-04-16,,180141,West,False,False
+2023-04-23,,180001,East,False,False
+2023-04-23,,180005,East,False,False
+2023-04-23,,180013,West,False,False
+2023-04-23,,180029,East,False,False
+2023-04-23,,180035,East,False,False
+2023-04-23,,180045,East,False,False
+2023-04-23,,180067,East,False,False
+2023-04-23,,180080,East,False,False
+2023-04-23,,180092,East,False,False
+2023-04-23,,180093,West,False,False
+2023-04-23,,180103,East,False,False
+2023-04-23,,180141,West,False,False
+2023-04-30,,180001,East,False,False
+2023-04-30,,180005,East,False,False
+2023-04-30,,180010,East,False,False
+2023-04-30,,180013,West,False,False
+2023-04-30,,180029,East,False,False
+2023-04-30,,180035,East,False,False
+2023-04-30,,180045,East,False,False
+2023-04-30,,180067,East,False,False
+2023-04-30,,180080,East,False,False
+2023-04-30,,180092,East,False,False
+2023-04-30,,180093,West,False,False
+2023-04-30,,180103,East,False,False
+2023-04-30,,180141,West,False,False
+2023-05-07,,180001,East,False,False
+2023-05-07,,180004,West,False,False
+2023-05-07,,180005,East,False,False
+2023-05-07,,180010,East,False,False
+2023-05-07,,180013,West,False,False
+2023-05-07,,180029,East,False,False
+2023-05-07,,180035,East,False,False
+2023-05-07,,180045,East,False,False
+2023-05-07,,180067,East,False,False
+2023-05-07,,180092,East,False,False
+2023-05-07,,180093,West,False,False
+2023-05-07,,180103,East,False,False
+2023-05-07,,180132,East,False,False
+2023-05-07,,180141,West,False,False
+2023-05-14,,180001,East,False,False
+2023-05-14,,180013,West,False,False
+2023-05-14,,180029,East,False,False
+2023-05-14,,180035,East,False,False
+2023-05-14,,180045,East,False,False
+2023-05-14,,180049,East,False,False
+2023-05-14,,180067,East,False,False
+2023-05-14,,180093,West,False,False
+2023-05-14,,180141,West,False,False
+2023-05-21,,180001,East,False,False
+2023-05-21,,180005,East,False,False
+2023-05-21,,180013,West,False,False
+2023-05-21,,180029,East,False,False
+2023-05-21,,180035,East,False,False
+2023-05-21,,180045,East,False,False
+2023-05-21,,180049,East,False,False
+2023-05-21,,180067,East,False,False
+2023-05-21,,180093,West,False,False
+2023-05-21,,180103,East,False,False
+2023-05-21,,180141,West,False,False
+2023-05-28,,180001,East,False,False
+2023-05-28,,180013,West,False,False
+2023-05-28,,180029,East,False,False
+2023-05-28,,180035,East,False,False
+2023-05-28,,180045,East,False,False
+2023-05-28,,180067,East,False,False
+2023-05-28,,180092,East,False,False
+2023-05-28,,180103,East,False,False
+2023-05-28,,180132,East,False,False
+2023-05-28,,180141,West,False,False
+2023-06-04,,180001,East,True,False
+2023-06-04,,180005,East,False,False
+2023-06-04,,180013,West,False,False
+2023-06-04,,180029,East,False,False
+2023-06-04,,180035,East,False,False
+2023-06-04,,180045,East,False,False
+2023-06-04,,180067,East,False,False
+2023-06-04,,180092,East,False,False
+2023-06-04,,180093,West,False,False
+2023-06-04,,180103,East,False,False
+2023-06-04,,180132,East,False,False
+2023-06-04,,180141,West,False,False
+2023-06-11,,180001,East,True,False
+2023-06-11,,180005,East,False,False
+2023-06-11,,180013,West,False,False
+2023-06-11,,180035,East,False,False
+2023-06-11,,180045,East,False,False
+2023-06-11,,180067,East,False,False
+2023-06-11,,180092,East,False,False
+2023-06-11,,180093,West,False,False
+2023-06-11,,180103,East,False,False
+2023-06-11,,180130,West,False,False
+2023-06-11,,180132,East,False,False
+2023-06-11,,180141,West,False,False
+2023-06-18,,180001,East,True,False
+2023-06-18,,180005,East,False,False
+2023-06-18,,180013,West,False,False
+2023-06-18,,180029,East,False,False
+2023-06-18,,180035,East,True,False
+2023-06-18,,180045,East,True,False
+2023-06-18,,180080,East,False,False
+2023-06-18,,180092,East,False,False
+2023-06-18,,180093,West,False,False
+2023-06-18,,180132,East,False,False
+2023-06-18,,180141,West,False,False
+2023-06-25,,180001,East,False,False
+2023-06-25,,180005,East,False,False
+2023-06-25,,180013,West,False,False
+2023-06-25,,180035,East,False,False
+2023-06-25,,180045,East,False,False
+2023-06-25,,180092,East,False,False
+2023-06-25,,180093,West,False,False
+2023-06-25,,180103,East,False,False
+2023-06-25,,180132,East,False,False
+2023-06-25,,180141,West,False,False
+2023-07-02,,180001,East,True,False
+2023-07-02,,180002,East,False,False
+2023-07-02,,180013,West,False,False
+2023-07-02,,180035,East,True,False
+2023-07-02,,180045,East,True,False
+2023-07-02,,180067,East,False,False
+2023-07-02,,180093,West,False,False
+2023-07-02,,180103,East,False,False
+2023-07-02,,180141,West,False,False
+2023-07-09,,180005,East,False,False
+2023-07-09,,180013,West,False,False
+2023-07-09,,180067,East,False,False
+2023-07-09,,180092,East,False,False
+2023-07-09,,180093,West,False,False
+2023-07-09,,180103,East,False,False
+2023-07-09,,180130,West,False,False
+2023-07-09,,180141,West,False,False
+2023-07-16,,180005,East,False,False
+2023-07-16,,180013,West,False,False
+2023-07-16,,180092,East,False,False
+2023-07-16,,180093,West,False,False
+2023-07-16,,180103,East,False,False
+2023-07-16,,180141,West,False,False
+2023-07-23,,180001,East,True,False
+2023-07-23,,180013,West,False,False
+2023-07-23,,180029,East,False,False
+2023-07-23,,180035,East,True,False
+2023-07-23,,180045,East,True,False
+2023-07-23,,180092,East,False,False
+2023-07-23,,180093,West,False,False
+2023-07-23,,180127,East,False,False
+2023-07-23,,180141,West,False,False
+2023-07-30,,180001,East,True,False
+2023-07-30,,180013,West,False,False
+2023-07-30,,180029,East,False,False
+2023-07-30,,180035,East,True,False
+2023-07-30,,180045,East,True,False
+2023-07-30,,180049,East,False,False
+2023-07-30,,180092,East,False,False
+2023-07-30,,180093,West,False,False
+2023-07-30,,180103,East,False,False
+2023-07-30,,180130,West,False,False
+2023-07-30,,180141,West,False,False
+2023-08-06,,180001,East,True,False
+2023-08-06,,180005,East,False,False
+2023-08-06,,180013,West,False,False
+2023-08-06,,180035,East,True,False
+2023-08-06,,180067,East,False,False
+2023-08-06,,180092,East,False,False
+2023-08-06,,180093,West,False,False
+2023-08-06,,180103,East,False,False
+2023-08-06,,180132,East,False,False
+2023-08-06,,180141,West,False,False
+2023-08-13,,180001,East,True,False
+2023-08-13,,180005,East,False,False
+2023-08-13,,180013,West,False,False
+2023-08-13,,180029,East,False,False
+2023-08-13,,180035,East,True,False
+2023-08-13,,180045,East,True,False
+2023-08-13,,180067,East,False,False
+2023-08-13,,180080,East,False,False
+2023-08-13,,180092,East,False,False
+2023-08-13,,180093,West,False,False
+2023-08-13,,180141,West,False,False
+2023-08-20,,180001,East,True,False
+2023-08-20,,180005,East,False,False
+2023-08-20,,180013,West,False,False
+2023-08-20,,180029,East,False,False
+2023-08-20,,180035,East,True,False
+2023-08-20,,180045,East,True,False
+2023-08-20,,180067,East,False,False
+2023-08-20,,180080,East,False,False
+2023-08-20,,180092,East,False,False
+2023-08-20,,180093,West,False,False
+2023-08-20,,180141,West,False,False
+2023-08-27,,180002,East,False,False
+2023-08-27,,180013,West,False,False
+2023-08-27,,180029,East,False,False
+2023-08-27,,180067,East,False,False
+2023-08-27,,180092,East,False,False
+2023-08-27,,180093,West,False,False
+2023-08-27,,180103,East,False,False
+2023-08-27,,180141,West,False,False
+2023-09-03,,180005,East,False,False
+2023-09-03,,180013,West,False,False
+2023-09-03,,180029,East,False,False
+2023-09-03,,180067,East,False,False
+2023-09-03,,180092,East,False,False
+2023-09-03,,180093,West,False,False
+2023-09-03,,180103,East,False,False
+2023-09-03,,180132,East,False,False
+2023-09-03,,180139,East,False,False
+2023-09-03,,180141,West,False,False
+2023-09-10,,180001,East,True,False
+2023-09-10,,180013,West,False,False
+2023-09-10,,180035,East,False,False
+2023-09-10,,180067,East,False,False
+2023-09-10,,180092,East,False,False
+2023-09-10,,180093,West,False,False
+2023-09-10,,180103,East,False,False
+2023-09-10,,180130,West,False,False
+2023-09-10,,180132,East,False,False
+2023-09-10,,180141,West,False,False
+2023-09-17,,180001,East,True,False
+2023-09-17,,180005,East,False,False
+2023-09-17,,180013,West,False,False
+2023-09-17,,180029,East,False,False
+2023-09-17,,180035,East,False,False
+2023-09-17,,180045,East,False,False
+2023-09-17,,180067,East,False,False
+2023-09-17,,180093,West,False,False
+2023-09-17,,180103,East,False,False
+2023-09-17,,180132,East,False,False
+2023-09-17,,180141,West,False,False
+2023-09-24,,180001,East,True,False
+2023-09-24,,180013,West,False,False
+2023-09-24,,180018,East,False,False
+2023-09-24,,180029,East,False,False
+2023-09-24,,180035,East,True,False
+2023-09-24,,180045,East,True,False
+2023-09-24,,180049,East,False,False
+2023-09-24,,180067,East,False,False
+2023-09-24,,180093,West,False,False
+2023-09-24,,180130,West,False,False
+2023-09-24,,180132,East,False,False
+2023-09-24,,180141,West,False,False
+2023-10-01,,180001,East,True,False
+2023-10-01,,180002,East,False,False
+2023-10-01,,180013,West,False,False
+2023-10-01,,180029,East,False,False
+2023-10-01,,180035,East,False,False
+2023-10-01,,180045,East,False,False
+2023-10-01,,180093,West,False,False
+2023-10-01,,180103,East,False,False
+2023-10-01,,180141,West,False,False
+2023-10-08,,180001,East,False,False
+2023-10-08,,180005,East,False,False
+2023-10-08,,180013,West,False,False
+2023-10-08,,180029,East,False,False
+2023-10-08,,180035,East,False,False
+2023-10-08,,180045,East,False,False
+2023-10-08,,180080,East,False,False
+2023-10-08,,180093,West,False,False
+2023-10-08,,180103,East,False,False
+2023-10-08,,180130,West,False,False
+2023-10-08,,180132,East,False,False
+2023-10-08,,180141,West,False,False
+2023-10-15,,180001,East,False,False
+2023-10-15,,180005,East,False,False
+2023-10-15,,180013,West,False,False
+2023-10-15,,180029,East,False,False
+2023-10-15,,180035,East,False,False
+2023-10-15,,180045,East,False,False
+2023-10-15,,180067,East,False,False
+2023-10-15,,180092,East,False,False
+2023-10-15,,180093,West,False,False
+2023-10-15,,180103,East,False,False
+2023-10-15,,180130,West,False,False
+2023-10-15,,180132,East,False,False
+2023-10-15,,180141,West,False,False
+2023-10-22,,180001,East,True,False
+2023-10-22,,180013,West,False,False
+2023-10-22,,180029,East,False,False
+2023-10-22,,180035,East,False,False
+2023-10-22,,180045,East,False,False
+2023-10-22,,180049,East,False,False
+2023-10-22,,180092,East,False,False
+2023-10-22,,180093,West,False,False
+2023-10-22,,180103,East,False,False
+2023-10-22,,180132,East,False,False
+2023-10-22,,180141,West,False,False
+2023-10-29,,180001,East,True,False
+2023-10-29,,180005,East,False,False
+2023-10-29,,180013,West,False,False
+2023-10-29,,180029,East,False,False
+2023-10-29,,180035,East,False,False
+2023-10-29,,180045,East,False,False
+2023-10-29,,180092,East,False,False
+2023-10-29,,180093,West,False,False
+2023-10-29,,180103,East,False,False
+2023-10-29,,180130,West,False,False
+2023-10-29,,180132,East,False,False
+2023-10-29,,180141,West,False,False
+2023-11-05,,180005,East,False,False
+2023-11-05,,180010,East,False,False
+2023-11-05,,180012,West,False,False
+2023-11-05,,180013,West,False,False
+2023-11-05,,180029,East,False,False
+2023-11-05,,180035,East,True,False
+2023-11-05,,180045,East,True,False
+2023-11-05,,180092,East,False,False
+2023-11-05,,180093,West,False,False
+2023-11-05,,180103,East,False,False
+2023-11-05,,180132,East,False,False
+2023-11-05,,180141,West,False,False
+2023-11-12,,180001,East,True,False
+2023-11-12,,180005,East,False,False
+2023-11-12,,180013,West,False,False
+2023-11-12,,180029,East,False,False
+2023-11-12,,180035,East,True,False
+2023-11-12,,180045,East,True,False
+2023-11-12,,180049,East,False,False
+2023-11-12,,180067,East,False,False
+2023-11-12,,180093,West,False,False
+2023-11-12,,180103,East,False,False
+2023-11-12,,180116,West,False,False
+2023-11-12,,180127,East,False,False
+2023-11-12,,180130,West,False,False
+2023-11-12,,180132,East,False,False
+2023-11-12,,180141,West,False,False
+2023-11-19,,180001,East,False,False
+2023-11-19,,180010,East,False,False
+2023-11-19,,180013,West,False,False
+2023-11-19,,180029,East,False,False
+2023-11-19,,180035,East,False,False
+2023-11-19,,180045,East,False,False
+2023-11-19,,180067,East,False,False
+2023-11-19,,180092,East,False,False
+2023-11-19,,180093,West,False,False
+2023-11-19,,180103,East,False,False
+2023-11-19,,180130,West,False,False
+2023-11-19,,180132,East,False,False
+2023-11-19,,180141,West,False,False
+2023-11-26,,180001,East,True,False
+2023-11-26,,180005,East,False,False
+2023-11-26,,180010,East,False,False
+2023-11-26,,180012,West,False,False
+2023-11-26,,180013,West,False,False
+2023-11-26,,180029,East,False,False
+2023-11-26,,180049,East,False,False
+2023-11-26,,180067,East,False,False
+2023-11-26,,180092,East,False,False
+2023-11-26,,180093,West,False,False
+2023-11-26,,180127,East,False,False
+2023-11-26,,180130,West,False,False
+2023-11-26,,180132,East,False,False
+2023-11-26,,180141,West,False,False
+2023-12-03,,180005,East,False,False
+2023-12-03,,180010,East,False,False
+2023-12-03,,180013,West,False,False
+2023-12-03,,180018,East,False,False
+2023-12-03,,180029,East,False,False
+2023-12-03,,180067,East,False,False
+2023-12-03,,180080,East,False,False
+2023-12-03,,180092,East,False,False
+2023-12-03,,180093,West,False,False
+2023-12-03,,180103,East,False,False
+2023-12-03,,180127,East,False,False
+2023-12-03,,180130,West,False,True
+2023-12-03,,180132,East,False,False
+2023-12-03,,180141,West,False,True
+2023-12-10,,180001,East,True,False
+2023-12-10,,180005,East,False,False
+2023-12-10,,180010,East,False,False
+2023-12-10,,180013,West,False,False
+2023-12-10,,180029,East,False,False
+2023-12-10,,180035,East,True,False
+2023-12-10,,180045,East,True,False
+2023-12-10,,180067,East,False,False
+2023-12-10,,180092,East,False,False
+2023-12-10,,180093,West,False,False
+2023-12-10,,180103,East,False,False
+2023-12-10,,180130,West,False,False
+2023-12-10,,180132,East,False,False
+2023-12-10,,180141,West,False,False
+2023-12-17,,180001,East,True,False
+2023-12-17,,180005,East,False,False
+2023-12-17,,180010,East,False,False
+2023-12-17,,180013,West,False,False
+2023-12-17,,180029,East,False,False
+2023-12-17,,180035,East,False,False
+2023-12-17,,180045,East,False,False
+2023-12-17,,180049,East,False,False
+2023-12-17,,180080,East,False,False
+2023-12-17,,180092,East,False,False
+2023-12-17,,180093,West,False,False
+2023-12-17,,180103,East,False,False
+2023-12-17,,180141,West,False,True
+2023-12-24,,180001,East,True,False
+2023-12-24,,180012,West,False,False
+2023-12-24,,180013,West,False,False
+2023-12-24,,180029,East,False,False
+2023-12-24,,180035,East,False,False
+2023-12-24,,180045,East,False,False
+2023-12-24,,180092,East,False,False
+2023-12-24,,180093,West,False,False
+2023-12-24,,180103,East,False,False
+2023-12-24,,180116,West,False,False
+2023-12-24,,180127,East,False,False
+2023-12-24,,180139,East,False,False
+2023-12-24,,180141,West,False,False
+2023-12-31,,180001,East,True,False
+2023-12-31,,180005,East,False,False
+2023-12-31,,180010,East,False,False
+2023-12-31,,180012,West,False,True
+2023-12-31,,180013,West,False,False
+2023-12-31,,180017,West,False,False
+2023-12-31,,180018,East,False,False
+2023-12-31,,180029,East,False,False
+2023-12-31,,180035,East,True,False
+2023-12-31,,180038,West,True,False
+2023-12-31,,180045,East,True,False
+2023-12-31,,180064,East,False,False
+2023-12-31,,180080,East,False,False
+2023-12-31,,180092,East,False,False
+2023-12-31,,180093,West,False,False
+2023-12-31,,180116,West,False,False
+2023-12-31,,180127,East,False,False
+2023-12-31,,180132,East,False,False
+2023-12-31,,180141,West,False,True
+2024-01-07,,180001,East,True,False
+2024-01-07,,180010,East,False,False
+2024-01-07,,180012,West,False,False
+2024-01-07,,180013,West,False,False
+2024-01-07,,180018,East,False,False
+2024-01-07,,180029,East,False,False
+2024-01-07,,180035,East,True,False
+2024-01-07,,180045,East,True,False
+2024-01-07,,180049,East,False,False
+2024-01-07,,180064,East,False,False
+2024-01-07,,180067,East,False,False
+2024-01-07,,180069,East,False,False
+2024-01-07,,180080,East,False,False
+2024-01-07,,180093,West,False,False
+2024-01-07,,180103,East,False,False
+2024-01-07,,180132,East,False,False
+2024-01-07,,180141,West,False,False
+2024-01-14,,180001,East,True,False
+2024-01-14,,180002,East,False,False
+2024-01-14,,180010,East,False,False
+2024-01-14,,180013,West,False,False
+2024-01-14,,180017,West,False,False
+2024-01-14,,180018,East,False,False
+2024-01-14,,180029,East,False,False
+2024-01-14,,180035,East,False,False
+2024-01-14,,180045,East,False,False
+2024-01-14,,180049,East,False,False
+2024-01-14,,180067,East,False,False
+2024-01-14,,180069,East,False,False
+2024-01-14,,180092,East,False,False
+2024-01-14,,180093,West,False,False
+2024-01-14,,180103,East,False,False
+2024-01-14,,180116,West,False,False
+2024-01-14,,180132,East,False,False
+2024-01-14,,180141,West,False,True
+2024-01-21,,180001,East,True,False
+2024-01-21,,180002,East,False,False
+2024-01-21,,180005,East,False,False
+2024-01-21,,180010,East,False,False
+2024-01-21,,180013,West,False,False
+2024-01-21,,180029,East,False,False
+2024-01-21,,180035,East,False,False
+2024-01-21,,180049,East,False,False
+2024-01-21,,180067,East,False,False
+2024-01-21,,180069,East,False,False
+2024-01-21,,180092,East,False,False
+2024-01-21,,180093,West,False,False
+2024-01-21,,180103,East,False,False
+2024-01-21,,180116,West,False,False
+2024-01-21,,180130,West,False,False
+2024-01-21,,180132,East,False,False
+2024-01-21,,180139,East,False,False
+2024-01-21,,180141,West,False,False
+2024-01-28,,180005,East,False,False
+2024-01-28,,180010,East,False,False
+2024-01-28,,180013,West,False,False
+2024-01-28,,180017,West,False,False
+2024-01-28,,180029,East,False,False
+2024-01-28,,180049,East,False,False
+2024-01-28,,180056,West,True,False
+2024-01-28,,180064,East,False,False
+2024-01-28,,180080,East,False,False
+2024-01-28,,180093,West,False,False
+2024-01-28,,180103,East,False,False
+2024-01-28,,180127,East,False,False
+2024-01-28,,180130,West,False,True
+2024-01-28,,180132,East,False,False
+2024-01-28,,180141,West,False,True
+2024-02-04,,180001,East,True,False
+2024-02-04,,180010,East,False,False
+2024-02-04,,180012,West,False,False
+2024-02-04,,180013,West,False,False
+2024-02-04,,180029,East,False,False
+2024-02-04,,180035,East,False,False
+2024-02-04,,180045,East,False,False
+2024-02-04,,180064,East,False,False
+2024-02-04,,180092,East,False,False
+2024-02-04,,180093,West,False,False
+2024-02-04,,180103,East,False,False
+2024-02-04,,180127,East,False,False
+2024-02-04,,180130,West,False,False
+2024-02-04,,180132,East,False,False
+2024-02-04,,180141,West,False,False
+2024-02-11,,180001,East,True,False
+2024-02-11,,180012,West,False,False
+2024-02-11,,180013,West,False,False
+2024-02-11,,180029,East,False,False
+2024-02-11,,180035,East,True,False
+2024-02-11,,180038,West,False,False
+2024-02-11,,180045,East,True,False
+2024-02-11,,180049,East,False,False
+2024-02-11,,180092,East,False,False
+2024-02-11,,180093,West,False,False
+2024-02-11,,180141,West,False,False
+2024-02-18,,180001,East,True,False
+2024-02-18,,180005,East,False,False
+2024-02-18,,180010,East,False,False
+2024-02-18,,180013,West,False,False
+2024-02-18,,180017,West,False,False
+2024-02-18,,180029,East,False,False
+2024-02-18,,180035,East,True,False
+2024-02-18,,180045,East,True,False
+2024-02-18,,180049,East,False,False
+2024-02-18,,180093,West,False,False
+2024-02-18,,180103,East,False,False
+2024-02-18,,180116,West,False,False
+2024-02-18,,180132,East,False,False
+2024-02-18,,180141,West,False,False
+2024-02-25,,180001,East,True,False
+2024-02-25,,180010,East,False,False
+2024-02-25,,180013,West,False,False
+2024-02-25,,180029,East,False,False
+2024-02-25,,180035,East,False,False
+2024-02-25,,180045,East,False,False
+2024-02-25,,180049,East,False,False
+2024-02-25,,180064,East,False,False
+2024-02-25,,180080,East,False,False
+2024-02-25,,180092,East,False,False
+2024-02-25,,180093,West,False,False
+2024-02-25,,180103,East,False,False
+2024-02-25,,180130,West,False,False
+2024-02-25,,180141,West,False,False
+2024-03-03,,180001,East,True,False
+2024-03-03,,180010,East,False,False
+2024-03-03,,180013,West,False,False
+2024-03-03,,180029,East,False,False
+2024-03-03,,180035,East,False,False
+2024-03-03,,180043,East,False,False
+2024-03-03,,180045,East,False,False
+2024-03-03,,180092,East,False,False
+2024-03-03,,180093,West,False,False
+2024-03-03,,180103,East,False,False
+2024-03-03,,180132,East,False,False
+2024-03-03,,180141,West,False,False
+2024-03-10,,180001,East,True,False
+2024-03-10,,180010,East,False,False
+2024-03-10,,180013,West,False,False
+2024-03-10,,180018,East,False,False
+2024-03-10,,180029,East,False,False
+2024-03-10,,180035,East,False,False
+2024-03-10,,180043,East,False,False
+2024-03-10,,180045,East,False,False
+2024-03-10,,180092,East,False,False
+2024-03-10,,180093,West,True,False
+2024-03-10,,180132,East,False,False
+2024-03-10,,180141,West,False,False
+2024-03-17,,180001,East,True,False
+2024-03-17,,180005,East,False,False
+2024-03-17,,180010,East,False,False
+2024-03-17,,180013,West,False,False
+2024-03-17,,180018,East,False,False
+2024-03-17,,180029,East,False,False
+2024-03-17,,180035,East,False,False
+2024-03-17,,180045,East,False,False
+2024-03-17,,180092,East,False,False
+2024-03-17,,180093,West,False,False
+2024-03-17,,180127,East,False,False
+2024-03-17,,180130,West,False,False
+2024-03-17,,180132,East,False,False
+2024-03-17,,180141,West,False,False
+2024-03-24,,180001,East,True,False
+2024-03-24,,180004,West,False,False
+2024-03-24,,180010,East,False,False
+2024-03-24,,180012,West,False,False
+2024-03-24,,180013,West,False,False
+2024-03-24,,180029,East,False,False
+2024-03-24,,180045,East,True,False
+2024-03-24,,180049,East,False,False
+2024-03-24,,180092,East,False,False
+2024-03-24,,180093,West,False,False
+2024-03-24,,180141,West,False,False
+2024-03-31,,180001,East,True,False
+2024-03-31,,180010,East,False,False
+2024-03-31,,180013,West,False,False
+2024-03-31,,180018,East,False,False
+2024-03-31,,180029,East,False,False
+2024-03-31,,180035,East,True,False
+2024-03-31,,180045,East,True,False
+2024-03-31,,180069,East,False,False
+2024-03-31,,180092,East,False,False
+2024-03-31,,180093,West,False,False
+2024-03-31,,180103,East,False,False
+2024-03-31,,181328,East,False,False
+2024-04-07,,180001,East,True,False
+2024-04-07,,180012,West,False,False
+2024-04-07,,180013,West,False,False
+2024-04-07,,180018,East,False,False
+2024-04-07,,180029,East,False,False
+2024-04-07,,180035,East,False,False
+2024-04-07,,180045,East,False,False
+2024-04-07,,180093,West,False,False
+2024-04-07,,180141,West,False,False
+2024-04-14,,180001,East,True,False
+2024-04-14,,180013,West,False,False
+2024-04-14,,180029,East,False,False
+2024-04-14,,180035,East,True,False
+2024-04-14,,180045,East,True,False
+2024-04-14,,180049,East,False,False
+2024-04-14,,180069,East,False,False
+2024-04-14,,180080,East,False,False
+2024-04-14,,180092,East,False,False
+2024-04-14,,180093,West,False,False
+2024-04-14,,180103,East,False,False
+2024-04-14,,180130,West,False,True
+2024-04-14,,180132,East,False,False
+2024-04-14,,180141,West,False,True
+2024-04-21,,180001,East,True,False
+2024-04-21,,180013,West,False,False
+2024-04-21,,180029,East,False,False
+2024-04-21,,180035,East,False,False
+2024-04-21,,180045,East,False,False
+2024-04-21,,180049,East,False,False
+2024-04-21,,180080,East,False,False
+2024-04-21,,180092,East,False,False
+2024-04-21,,180093,West,False,False
+2024-04-21,,180141,West,False,True

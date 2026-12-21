@@ -1,0 +1,3 @@
+side,hospitals,hospital_weeks,missing_icu,missing_share
+East,42,8163,2703,0.33112826166850423
+West,26,5054,1553,0.3072813612979818
