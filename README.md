@@ -23,6 +23,24 @@ An end-to-end analysis of hospital ICU capacity in Kentucky and its seven border
 
 Plain reading: Kentucky was not an outlier before Delta, then ran hot in both Delta and Omicron while its neighbors mostly did not. Missouri and West Virginia look much like Kentucky; Illinois, Virginia, Indiana and Ohio are the main source of the gap.
 
+## East and West Kentucky, measured the same way
+
+Question: if two coordinating teams split the state, where did each run out of room, and when did the only open beds sit on the other side?
+
+| Omicron 2021-22 | East | West |
+|---|---|---|
+| Strained hospital-weeks | 252 | 180 |
+| No room within 60 miles | 36 (14%) | 80 (44%) |
+
+- In Omicron, strained West hospital-weeks had no room nearby more often than East ones (permutation p = 0.003).
+- In Delta the gap was 45% West against 35% East, which the test does not separate from chance (p = 0.23).
+- Across all weeks, room existed only across the line in 45 West strained weeks (4.1%) against 15 East (0.7%), p = 0.004. The counts are small.
+- About a third of hospital-weeks have no ICU value on either side (East 33%, West 31%).
+
+![East and West comparison](outputs/east_west/east_west.png)
+
+East/West is my nearest-hub rule, not an official RMOCC boundary. The data shows beds, not transfers. Full rules and limits: [docs/east_west_definitions.md](docs/east_west_definitions.md). Run with `python3 scripts/08_east_west.py`. I used an AI assistant to draft the code.
+
 ## The pictures
 
 **Kentucky's ICU filled up faster than its neighbors during Delta and Omicron.**
@@ -102,8 +120,8 @@ The built `dashboard/index.html` is already included. Rebuilding it needs Chart.
 ```
 data_raw/          you download these (ignored by git)
 data_clean/        cleaned hospital-week and state-week files
-docs/              cleaning_log.csv, data_dictionary.md, kpi_definitions.md, star_schema.md
-scripts/           01 clean, 02 analyze, 03 figures, 04 dashboard, 05 SQL checks, 06 KPIs and weekly report, 07 star schema
+docs/              cleaning_log.csv, data_dictionary.md, kpi_definitions.md, star_schema.md, east_west_definitions.md
+scripts/           01 clean, 02 analyze, 03 figures, 04 dashboard, 05 SQL checks, 06 KPIs and weekly report, 07 star schema, 08 East/West comparison
 sql/               four queries cross-checked against pandas, plus the star schema build, a wave query and its checks
 outputs/           result tables, headline_facts.json, figures/
 tableau_extracts/  flat files for Tableau or Power BI; star/ holds the star schema tables
